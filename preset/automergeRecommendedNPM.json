@@ -76,7 +76,8 @@
         "cronstrue",
         "chart.js",
         "brace-expansion",
-        "jquery"
+        "jquery",
+        "select2"
       ]
     },
     {
