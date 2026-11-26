@@ -75,7 +75,8 @@
         "lottie-react-native",
         "cronstrue",
         "chart.js",
-        "brace-expansion"
+        "brace-expansion",
+        "jquery"
       ]
     },
     {
