@@ -538,8 +538,8 @@ __metadata:
   linkType: hard
 
 "@containerbase/base@npm:^15.0.0":
-  version: 15.0.1
-  resolution: "@containerbase/base@npm:15.0.1"
+  version: 15.1.0
+  resolution: "@containerbase/base@npm:15.1.0"
   dependencies:
     semver: "npm:^7.8.5"
   peerDependencies:
@@ -547,7 +547,7 @@ __metadata:
   peerDependenciesMeta:
     zod:
       optional: true
-  checksum: 10/7d50c91cdb349242b27ef20747151763c259e38308dcaeea015be4ce258849baacef30c3be597e398bd8a689ff13a7fa4c94e91171d3b33ec9112b4c217bb4c6
+  checksum: 10/2984f13b4ce0f558cb06939e93f710e9a3f098f07af7da89a2d3306c425c4ddf32686c7dcebbd3414b8ffff828a9312059881e18c65cb3bd9001832459128f8e
   languageName: node
   linkType: hard
 
@@ -2985,11 +2985,11 @@ __metadata:
   linkType: hard
 
 "brace-expansion@npm:^5.0.12, brace-expansion@npm:^5.0.8":
-  version: 5.1.0
-  resolution: "brace-expansion@npm:5.1.0"
+  version: 5.1.2
+  resolution: "brace-expansion@npm:5.1.2"
   dependencies:
     balanced-match: "npm:^4.0.2"
-  checksum: 10/60a4caf41000afc451c8e46633a5af354e482e114048094fd2e2b8675496fabb956025bda3228a2b99e38c339e666eb72c3416568440746e0401da6127179ac3
+  checksum: 10/cd8109849fc4a8688a8f99fba0fe461f1f0f821bfb534ea7c74f6068b46521d1bd2bbdd10d59b1a23e2ce1e14def98498518e790efad2534c37e862d522dfd71
   languageName: node
   linkType: hard
 
@@ -4473,9 +4473,9 @@ __metadata:
   linkType: hard
 
 "flatted@npm:^3.4.2, flatted@npm:^3.4.4":
-  version: 3.4.4
-  resolution: "flatted@npm:3.4.4"
-  checksum: 10/5a6682ab87ed15e125419c61352c4bef26f310adceece03eae5f22c119d64ed47bfc0ee1948a77d0122559eaa86395ea06ef45b59bfe3db4fb13fb4cdff876de
+  version: 3.5.0
+  resolution: "flatted@npm:3.5.0"
+  checksum: 10/b0cb9a52f43e5e5d6251645c544b755610ce659a3d99876b61809b15160ab863fa3a86203a4f0ecc74718d7f128026152a5a701711c5b018a1159da3134610c3
   languageName: node
   linkType: hard
 
@@ -5117,13 +5117,13 @@ __metadata:
   linkType: hard
 
 "import-in-the-middle@npm:^3.0.0":
-  version: 3.7.0
-  resolution: "import-in-the-middle@npm:3.7.0"
+  version: 3.7.1
+  resolution: "import-in-the-middle@npm:3.7.1"
   dependencies:
     cjs-module-lexer: "npm:^2.2.0"
     es-module-lexer: "npm:^3.0.4"
     module-details-from-path: "npm:^1.0.4"
-  checksum: 10/a57581cdbd92fd35f455ce87ba932ea5e50b05e92cb40121078bd1c56f20c6cdf6398a38b01219d1a6065dbafdf2524c67b67eddf5fa97c84dd170fed9ed9504
+  checksum: 10/bd9460fc9cb412c4d21c3f9f288afce0d94eb196e3d185e9df172a13ea8ac47d2e34551e816760634b54e47ad6a2384d488b5c4156cb4749652e8ee4c2a4cc92
   languageName: node
   linkType: hard
 
