@@ -154,9 +154,10 @@ GEM
     rubocop-factory_bot (2.28.0)
       lint_roller (~> 1.1)
       rubocop (~> 1.72, >= 1.72.1)
-    rubocop-magic_numbers (0.6.0)
+    rubocop-magic_numbers (0.8.0)
+      lint_roller (~> 1.1)
       parser
-      rubocop
+      rubocop (>= 1.72.1)
     rubocop-performance (1.27.0)
       lint_roller (~> 1.1)
       rubocop (>= 1.89.0, < 2.0)
@@ -299,7 +300,7 @@ CHECKSUMS
   rubocop-capybara (2.23.0) sha256=f9ea1ba3a7561ee8e88cf76fc378ce517ce5327155f305ee7b5c2500e5aee357
   rubocop-config-captive (2.3.1) sha256=d1c55e26dbb0468cc8bed081de415fa5180d86ff079d86b0bdcbc9b0303e5a55
   rubocop-factory_bot (2.28.0) sha256=4b17fc02124444173317e131759d195b0d762844a71a29fe8139c1105d92f0cb
-  rubocop-magic_numbers (0.6.0) sha256=44d1c28eadbfb728c2f2f7e8e2355e5f56e7e6ef44c2532bf5ab33cb58221d15
+  rubocop-magic_numbers (0.8.0) sha256=c4fa4fa93838d8a2d49ab2489f58e6aa5e77c599935a428be6cc7122424d1838
   rubocop-performance (1.27.0) sha256=eeeb1374d062a368ee1c787b70eb0b0cc4b184cb1f8565f424760946146d61ce
   rubocop-rails (2.38.0) sha256=6e2b7c532efa95e3050371bec20b8f5b025662acead8bc70ee31f0e3e6fa2f06
   rubocop-rails-omakase (1.1.0) sha256=2af73ac8ee5852de2919abbd2618af9c15c19b512c4cfc1f9a5d3b6ef009109d
