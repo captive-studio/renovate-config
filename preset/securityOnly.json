@@ -1,0 +1,9 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "description": "Correctif de sécurité automatique : seules les dépendances vulnérables montent, à la plus petite version corrective, mergées sans délai. À ne pas combiner avec base, qui couvre déjà les vulnérabilités.",
+  "extends": ["security:only-security-updates"],
+  "vulnerabilityAlerts": {
+    "minimumReleaseAge": null,
+    "automerge": true
+  }
+}
