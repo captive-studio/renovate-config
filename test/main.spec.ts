@@ -68,6 +68,10 @@ describe('Vulnerability alerts', () => {
     expect(securityOnlyJSON.extends).toEqual(['security:only-security-updates']);
     expect(securityOnlyJSON.vulnerabilityAlerts).toEqual({ minimumReleaseAge: null, automerge: true });
   });
+
+  test('securityOnly merges by itself, without the repository auto-merge setting', () => {
+    expect(securityOnlyJSON.platformAutomerge).toBe(false);
+  });
 });
 
 describe('setup-ruby', () => {
