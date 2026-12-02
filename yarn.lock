@@ -538,8 +538,8 @@ __metadata:
   linkType: hard
 
 "@containerbase/base@npm:^15.0.0":
-  version: 15.1.1
-  resolution: "@containerbase/base@npm:15.1.1"
+  version: 15.1.3
+  resolution: "@containerbase/base@npm:15.1.3"
   dependencies:
     semver: "npm:^7.8.5"
   peerDependencies:
@@ -547,7 +547,7 @@ __metadata:
   peerDependenciesMeta:
     zod:
       optional: true
-  checksum: 10/38cf98e2b1e4915251df7bbb29a2da86373d9fd315db5d52490de1f700bda257672002def6e8a20e5de8b56e4521c737248721b93adb25d0982ca9a9d32f350e
+  checksum: 10/fe95a3c59b2bbdd1725ccb490372ce410d5321a13f56ed41dd2a6a6c5971e254d8e77c5cb5280ffd76e5861c41fff957ea7ccc91abd40a47321e21a9a3bcf7f2
   languageName: node
   linkType: hard
 
@@ -4325,9 +4325,9 @@ __metadata:
   linkType: hard
 
 "fast-equals@npm:^6.4.1":
-  version: 6.4.2
-  resolution: "fast-equals@npm:6.4.2"
-  checksum: 10/e2819f24771e321e779bb5ba68fecf89da1a6867b7319073daaec34075daf2b961c9740dc5fc90a6660924cf5eb1785b6ce41196cfc5ffbca344e00d8d3f87f0
+  version: 6.4.3
+  resolution: "fast-equals@npm:6.4.3"
+  checksum: 10/da5cc0ffacbdd8d81ba8c3eac2274597b4fd61cadc850612c1dce84d77397fbf2a3bfaf16326b8df92a118e0afc295b060e8a573cc3580d95809ee6407bfc67c
   languageName: node
   linkType: hard
 
@@ -4473,9 +4473,9 @@ __metadata:
   linkType: hard
 
 "flatted@npm:^3.4.2, flatted@npm:^3.4.4":
-  version: 3.5.0
-  resolution: "flatted@npm:3.5.0"
-  checksum: 10/b0cb9a52f43e5e5d6251645c544b755610ce659a3d99876b61809b15160ab863fa3a86203a4f0ecc74718d7f128026152a5a701711c5b018a1159da3134610c3
+  version: 3.5.1
+  resolution: "flatted@npm:3.5.1"
+  checksum: 10/a2bead23aa0eb55da016e8bd1fec5a5ea0c1ac225c9a53a62faa161ade89976aee0244325dc3605dcd00c3a9e497c666c3f13714904e4de28feb9947a83550de
   languageName: node
   linkType: hard
 
