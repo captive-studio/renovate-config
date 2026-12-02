@@ -108,6 +108,18 @@ Tout dépôt Expo doit ajouter `github>captive-studio/renovate-config//preset/ex
 }
 ```
 
+**Correctifs de sécurité seulement** (dépôt client qui n'a pas de config Renovate) :
+
+Seules les dépendances vulnérables montent, à la plus petite version qui corrige la faille, et la PR se merge seule. Ne pas l'ajouter à `:application` ou `:library`, qui couvrent déjà les vulnérabilités : il couperait toutes les autres mises à jour.
+
+```jsonc
+// renovate.json
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["github>captive-studio/renovate-config//preset/securityOnly"]
+}
+```
+
 #### 2. Configurer les propriétaires (`CODEOWNERS`)
 
 > ⚠️ Sans propriétaires définis, les PR de maintenance risquent d’être ignorées.
