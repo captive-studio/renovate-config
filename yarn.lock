@@ -538,8 +538,8 @@ __metadata:
   linkType: hard
 
 "@containerbase/base@npm:^15.0.0":
-  version: 15.1.4
-  resolution: "@containerbase/base@npm:15.1.4"
+  version: 15.1.6
+  resolution: "@containerbase/base@npm:15.1.6"
   dependencies:
     semver: "npm:^7.8.5"
   peerDependencies:
@@ -547,7 +547,7 @@ __metadata:
   peerDependenciesMeta:
     zod:
       optional: true
-  checksum: 10/3d6919b505cf6982afac7fb9c6f1d6a6565da4f9a2e3450e9b6bc13194e2f9db8470622c2244346d6a23d8ba6ee2d3aaa14f3120027ad942a25ea26c31132450
+  checksum: 10/2564518f2352f4642344a86dbcd9e1dbd8f7c37d926922e0db8779552b070d77937012d6ae96f5341d7ee8818c86e8344c5c907dba04ce136569bdfba1bc0cde
   languageName: node
   linkType: hard
 
