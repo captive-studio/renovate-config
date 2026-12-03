@@ -508,7 +508,7 @@ __metadata:
     markdown-magic-subpackage-list: "npm:2.1.0"
     npm-run-all2: "npm:9.1.0"
     prettier: "npm:3.10.1"
-    renovate: "npm:44.264.1"
+    renovate: "npm:45.1.0"
     vite: "npm:8.4.0"
     vitest: "npm:5.1.2"
   languageName: unknown
@@ -523,9 +523,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@containerbase/base@npm:14.70.0":
-  version: 14.70.0
-  resolution: "@containerbase/base@npm:14.70.0"
+"@containerbase/base@npm:15.0.1":
+  version: 15.0.1
+  resolution: "@containerbase/base@npm:15.0.1"
   dependencies:
     semver: "npm:^7.8.5"
   peerDependencies:
@@ -533,7 +533,7 @@ __metadata:
   peerDependenciesMeta:
     zod:
       optional: true
-  checksum: 10/9abc5d72a626a50dc1dc2d704db263b4904cebcb3e90db0620108371f0049a5fca15b8dcbedb3b1ada3c424dd0fa879d38155d7a019621fccf1ffea5b9014b23
+  checksum: 10/7d50c91cdb349242b27ef20747151763c259e38308dcaeea015be4ce258849baacef30c3be597e398bd8a689ff13a7fa4c94e91171d3b33ec9112b4c217bb4c6
   languageName: node
   linkType: hard
 
@@ -2038,17 +2038,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@renovatebot/base-image@npm:13.178.1":
-  version: 13.178.1
-  resolution: "@renovatebot/base-image@npm:13.178.1"
+"@renovatebot/base-image@npm:14.1.0":
+  version: 14.1.0
+  resolution: "@renovatebot/base-image@npm:14.1.0"
   dependencies:
-    "@containerbase/base": "npm:14.70.0"
+    "@containerbase/base": "npm:15.0.1"
   peerDependencies:
     zod: ^4.0.0
   peerDependenciesMeta:
     zod:
       optional: true
-  checksum: 10/c0125c8577d06c269c75c6a828c21bdb777f5eaf13b9dfe0cccce517bb0d5d9b57d27dd03252ff5a17414d36fa755948f84b5ef3d39f82ef55a0d5ba7dc3faf6
+  checksum: 10/79a78d2a0d2396ca0a40b2d25d356091aecd20f4c9a42b8da8671fe2842222ff56acddc8b29a71560a6b817fe7d19afcec0c43820fe1dff0d9190dde8b5cbae7
   languageName: node
   linkType: hard
 
@@ -4722,14 +4722,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"glob@npm:13.0.6":
-  version: 13.0.6
-  resolution: "glob@npm:13.0.6"
+"glob@npm:14.0.6":
+  version: 14.0.6
+  resolution: "glob@npm:14.0.6"
   dependencies:
-    minimatch: "npm:^10.2.2"
+    minimatch: "npm:^11.0.5"
     minipass: "npm:^7.1.3"
-    path-scurry: "npm:^2.0.2"
-  checksum: 10/201ad69e5f0aa74e1d8c00a481581f8b8c804b6a4fbfabeeb8541f5d756932800331daeba99b58fb9e4cd67e12ba5a7eba5b82fb476691588418060b84353214
+    path-scurry: "npm:^3.0.0"
+  checksum: 10/6674454c61d4146ce33c9bfa7980273c16f14893538805ca4c38ca4de7fc1823f01ea4db10da8db4e2d18391fa58c9ad6b72b59b0598ac60b8bce746429e84ea
   languageName: node
   linkType: hard
 
@@ -6467,12 +6467,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"minimatch@npm:10.2.6, minimatch@npm:^10.2.2, minimatch@npm:~10.2.4":
-  version: 10.2.6
-  resolution: "minimatch@npm:10.2.6"
+"minimatch@npm:11.0.9":
+  version: 11.0.9
+  resolution: "minimatch@npm:11.0.9"
   dependencies:
-    brace-expansion: "npm:^5.0.8"
-  checksum: 10/a5e43f7c57d6061a77da320b42aa35ffff826030cf67c83c0eee47a26ede4d66486935881492b968c609bf27a7d48cc4b9f54b2806643cd8fb792fcf9240cc1b
+    "@isaacs/nonrecursive-glob-match": "npm:^1.1.0"
+    brace-expansion: "npm:^5.0.12"
+  checksum: 10/5a17bd87033371c50dbabead4b461d3a40ffedb496939a2da14f67f1381813db959ec0d32716cfe4eaa83f3ae945cdee2343398be20f7d195799d8b12981565d
   languageName: node
   linkType: hard
 
@@ -6482,6 +6483,15 @@ __metadata:
   dependencies:
     brace-expansion: "npm:^1.1.7"
   checksum: 10/b11a7ee5773cd34c1a0c8436cdbe910901018fb4b6cb47aa508a18d567f6efd2148507959e35fba798389b161b8604a2d704ccef751ea36bd4582f9852b7d63f
+  languageName: node
+  linkType: hard
+
+"minimatch@npm:^10.2.2, minimatch@npm:~10.2.4":
+  version: 10.2.6
+  resolution: "minimatch@npm:10.2.6"
+  dependencies:
+    brace-expansion: "npm:^5.0.8"
+  checksum: 10/a5e43f7c57d6061a77da320b42aa35ffff826030cf67c83c0eee47a26ede4d66486935881492b968c609bf27a7d48cc4b9f54b2806643cd8fb792fcf9240cc1b
   languageName: node
   linkType: hard
 
@@ -7120,6 +7130,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"path-scurry@npm:^3.0.0":
+  version: 3.0.3
+  resolution: "path-scurry@npm:3.0.3"
+  dependencies:
+    lru-cache: "npm:^11.0.0"
+    minipass: "npm:^7.1.2"
+  checksum: 10/abbed2962f9e3e666c644d8b23d8250bd6a29140e55236f126f95c1d193bab5f949b1bb910712c4cec57ae4d438af7e66daacb119af297f00e44b9e5d77bb6b2
+  languageName: node
+  linkType: hard
+
 "pend@npm:~1.2.0":
   version: 1.2.0
   resolution: "pend@npm:1.2.0"
@@ -7393,9 +7413,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"renovate@npm:44.264.1":
-  version: 44.264.1
-  resolution: "renovate@npm:44.264.1"
+"renovate@npm:45.1.0":
+  version: 45.1.0
+  resolution: "renovate@npm:45.1.0"
   dependencies:
     "@aws-sdk/client-codecommit": "npm:3.1139.0"
     "@aws-sdk/client-ec2": "npm:3.1139.0"
@@ -7428,7 +7448,7 @@ __metadata:
     "@pnpm/parse-overrides": "npm:1001.0.4"
     "@qnighy/marshal": "npm:0.1.3"
     "@redis/client": "npm:6.3.1"
-    "@renovatebot/base-image": "npm:13.178.1"
+    "@renovatebot/base-image": "npm:14.1.0"
     "@renovatebot/detect-tools": "npm:5.0.0"
     "@renovatebot/good-enough-parser": "npm:4.0.3"
     "@renovatebot/osv-offline": "npm:4.5.11"
@@ -7467,7 +7487,7 @@ __metadata:
     fs-extra: "npm:11.4.1"
     git-url-parse: "npm:16.1.0"
     github-url-from-git: "npm:1.5.0"
-    glob: "npm:13.0.6"
+    glob: "npm:14.0.6"
     global-agent: "npm:3.0.0"
     google-auth-library: "npm:11.3.4"
     got: "npm:16.2.0"
@@ -7484,7 +7504,7 @@ __metadata:
     luxon: "npm:3.7.2"
     markdown-it: "npm:15.0.3"
     markdown-table: "npm:3.1.0"
-    minimatch: "npm:10.2.6"
+    minimatch: "npm:11.0.9"
     moo: "npm:0.5.3"
     ms: "npm:2.1.3"
     neotraverse: "npm:1.0.2"
@@ -7529,7 +7549,7 @@ __metadata:
   bin:
     renovate: dist/renovate.js
     renovate-config-validator: dist/config-validator.js
-  checksum: 10/2a16257718a93ae30fee0a01194eabecf343ae908cfbc517a002d10a95d2e2f5829a934a8f16be30fd45533f8fea4cea6c046eff30fd8d77c9a6608ceca55207
+  checksum: 10/548f988ab33efe69c473729288c8a40d2b3ccda2d029ce1f65cb7f43faa416d4d4e0e902641bbcdd60842b65a32d498a893832976868ffacc8759cd9e58aa650
   languageName: node
   linkType: hard
 
