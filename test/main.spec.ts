@@ -8,6 +8,7 @@ import minimumReleaseAgeJSON from '../preset/minimumReleaseAge.json';
 import expoJSON from '../preset/expo.json';
 import ghcrJSON from '../preset/ghcr.json';
 import setupRubyJSON from '../preset/setupRuby.json';
+import securityOnlyJSON from '../preset/securityOnly.json';
 import { resolvedPackageRules, targetsNamespace } from './resolved-config';
 
 describe('Configuration snapshot', () => {
@@ -61,6 +62,15 @@ describe('Vulnerability alerts', () => {
   test('ships security fixes without release delay and automerges them', () => {
     expect(baseJSON.osvVulnerabilityAlerts).toBe(true);
     expect(baseJSON.vulnerabilityAlerts).toMatchObject({ minimumReleaseAge: null, automerge: true });
+  });
+
+  test('securityOnly updates nothing but vulnerable dependencies, automerged without delay', () => {
+    expect(securityOnlyJSON.extends).toEqual(['security:only-security-updates']);
+    expect(securityOnlyJSON.vulnerabilityAlerts).toEqual({ minimumReleaseAge: null, automerge: true });
+  });
+
+  test('securityOnly merges by itself, without the repository auto-merge setting', () => {
+    expect(securityOnlyJSON.platformAutomerge).toBe(false);
   });
 });
 
