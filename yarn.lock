@@ -508,7 +508,7 @@ __metadata:
     markdown-magic-subpackage-list: "npm:2.1.0"
     npm-run-all2: "npm:9.1.0"
     prettier: "npm:3.10.2"
-    renovate: "npm:45.2.0"
+    renovate: "npm:45.5.1"
     vite: "npm:8.4.1"
     vitest: "npm:5.1.2"
   languageName: unknown
@@ -2038,9 +2038,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@renovatebot/base-image@npm:14.1.0":
-  version: 14.1.0
-  resolution: "@renovatebot/base-image@npm:14.1.0"
+"@renovatebot/base-image@npm:14.2.0":
+  version: 14.2.0
+  resolution: "@renovatebot/base-image@npm:14.2.0"
   dependencies:
     "@containerbase/base": "npm:15.0.1"
   peerDependencies:
@@ -2048,7 +2048,7 @@ __metadata:
   peerDependenciesMeta:
     zod:
       optional: true
-  checksum: 10/79a78d2a0d2396ca0a40b2d25d356091aecd20f4c9a42b8da8671fe2842222ff56acddc8b29a71560a6b817fe7d19afcec0c43820fe1dff0d9190dde8b5cbae7
+  checksum: 10/3faf15ec01f0ecfa46494827ecd6ad8839138289d0a8ade2045ffa0b442b032415976efcefe74a7e3818cd19b659d6fee6617fed34e0f27d65814234d3a11273
   languageName: node
   linkType: hard
 
@@ -2637,9 +2637,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@yarnpkg/core@npm:4.9.1":
-  version: 4.9.1
-  resolution: "@yarnpkg/core@npm:4.9.1"
+"@yarnpkg/core@npm:4.9.3":
+  version: 4.9.3
+  resolution: "@yarnpkg/core@npm:4.9.3"
   dependencies:
     "@arcanis/slice-ansi": "npm:^1.1.1"
     "@types/semver": "npm:^7.1.0"
@@ -2647,7 +2647,7 @@ __metadata:
     "@yarnpkg/fslib": "npm:^3.1.5"
     "@yarnpkg/libzip": "npm:^3.2.2"
     "@yarnpkg/parsers": "npm:^3.1.0"
-    "@yarnpkg/shell": "npm:^4.1.3"
+    "@yarnpkg/shell": "npm:^4.1.4"
     camelcase: "npm:^5.3.1"
     chalk: "npm:^4.1.2"
     ci-info: "npm:^4.0.0"
@@ -2667,7 +2667,7 @@ __metadata:
     tinylogic: "npm:^2.0.0"
     treeify: "npm:^1.1.0"
     tslib: "npm:^2.4.0"
-  checksum: 10/d8aaa8670b82efbb0a92e4df92f5fd67143c66408d9fa28607725b534e80bc6647b627df4798672575bb818bc603a14ff8f7dcd1020c8d79efef4291e874ef67
+  checksum: 10/ce40fcb733d4cde0b0b9f00d4bd33239799b96f68e4cbfb2e3e6a846d916f96fa0e6f7606d36b0eaf937fcb5078cf68cbba8c477f5a72c92c1bcd5a0f7df0fa8
   languageName: node
   linkType: hard
 
@@ -2703,7 +2703,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@yarnpkg/shell@npm:^4.1.3":
+"@yarnpkg/shell@npm:^4.1.4":
   version: 4.1.4
   resolution: "@yarnpkg/shell@npm:4.1.4"
   dependencies:
@@ -3850,6 +3850,13 @@ __metadata:
   dependencies:
     safe-buffer: "npm:^5.0.1"
   checksum: 10/878e1aab8a42773320bc04c6de420bee21aebd71810e40b1799880a8a1c4594bcd6adc3d4213a0fb8147d4c3f529d8f9a618d7f59ad5a9a41b142058aceda23f
+  languageName: node
+  linkType: hard
+
+"eckey-utils@npm:^0.7.14":
+  version: 0.7.14
+  resolution: "eckey-utils@npm:0.7.14"
+  checksum: 10/97cb68c76e9b881333ebbc80747806d757abab0e69fcd8746898db6e100d15ce7aac93203dda7cd70f623ed1650a0502943c3b1586dc5bde6f4248d96ff91777
   languageName: node
   linkType: hard
 
@@ -6871,15 +6878,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"openpgp@npm:6.3.2":
-  version: 6.3.2
-  resolution: "openpgp@npm:6.3.2"
+"openpgp@npm:6.3.3":
+  version: 6.3.3
+  resolution: "openpgp@npm:6.3.3"
+  dependencies:
+    eckey-utils: "npm:^0.7.14"
   peerDependencies:
     "@openpgp/web-stream-tools": ~0.3.0
   peerDependenciesMeta:
     "@openpgp/web-stream-tools":
       optional: true
-  checksum: 10/42ea7f45fd04685750c968e26ad6c3b65a41eb2c3ee82c7c82bc3f016fb4f3be119b8b2e81b76df4e0f57d3e131276925ea95c0799e9fb91666f2b61f487703a
+  checksum: 10/37cef4b53ef4ed677be409b33ce4914099b3587c760a3f748b13d80328585c2c866164edba99199ac7e267c3ddd814bd8de527aee0515aacb747498015455da0
   languageName: node
   linkType: hard
 
@@ -7422,9 +7431,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"renovate@npm:45.2.0":
-  version: 45.2.0
-  resolution: "renovate@npm:45.2.0"
+"renovate@npm:45.5.1":
+  version: 45.5.1
+  resolution: "renovate@npm:45.5.1"
   dependencies:
     "@aws-sdk/client-codecommit": "npm:3.1139.0"
     "@aws-sdk/client-ec2": "npm:3.1139.0"
@@ -7457,7 +7466,7 @@ __metadata:
     "@pnpm/parse-overrides": "npm:1001.0.4"
     "@qnighy/marshal": "npm:0.1.3"
     "@redis/client": "npm:6.3.1"
-    "@renovatebot/base-image": "npm:14.1.0"
+    "@renovatebot/base-image": "npm:14.2.0"
     "@renovatebot/detect-tools": "npm:5.0.0"
     "@renovatebot/good-enough-parser": "npm:4.0.3"
     "@renovatebot/osv-offline": "npm:4.5.11"
@@ -7465,7 +7474,7 @@ __metadata:
     "@renovatebot/pgp": "npm:2.0.6"
     "@renovatebot/ruby-semver": "npm:6.0.0"
     "@sindresorhus/is": "npm:8.1.0"
-    "@yarnpkg/core": "npm:4.9.1"
+    "@yarnpkg/core": "npm:4.9.3"
     "@yarnpkg/parsers": "npm:3.1.0"
     adm-zip: "npm:0.6.1"
     ae-cvss-calculator: "npm:1.0.13"
@@ -7518,7 +7527,7 @@ __metadata:
     ms: "npm:2.1.3"
     neotraverse: "npm:1.0.2"
     node-html-parser: "npm:9.0.7"
-    openpgp: "npm:6.3.2"
+    openpgp: "npm:6.3.3"
     p-all: "npm:5.0.1"
     p-map: "npm:7.1.1"
     p-queue: "npm:9.3.5"
@@ -7558,7 +7567,7 @@ __metadata:
   bin:
     renovate: dist/renovate.js
     renovate-config-validator: dist/config-validator.js
-  checksum: 10/6d6f2f2230eaa5297853ba33e14b44e7efe8d2f284cc561fd981b8961204b890eee4d0fcc3959d21b0c273644962d87e81e7698174da2a112e8bfbd241d1553a
+  checksum: 10/ab3cf5ceb351c46495f5132c315fd896148c06573e29e66729fab71fb0aa1f62f653094c81071c137e9df225c7d4c028f85b3d145d7e23a006ee6293fa8da635
   languageName: node
   linkType: hard
 
