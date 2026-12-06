@@ -69,7 +69,7 @@
     "markdown-magic-subpackage-list": "2.1.0",
     "npm-run-all2": "9.1.0",
     "prettier": "3.10.2",
-    "renovate": "45.7.0",
+    "renovate": "45.8.0",
     "vite": "8.4.1",
     "vitest": "5.1.2"
   },
