@@ -508,7 +508,7 @@ __metadata:
     markdown-magic-subpackage-list: "npm:2.1.0"
     npm-run-all2: "npm:9.1.0"
     prettier: "npm:3.10.2"
-    renovate: "npm:45.11.2"
+    renovate: "npm:45.12.1"
     vite: "npm:8.4.1"
     vitest: "npm:5.1.2"
   languageName: unknown
@@ -5111,10 +5111,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"ignore@npm:7.0.16":
-  version: 7.0.16
-  resolution: "ignore@npm:7.0.16"
-  checksum: 10/1b7ce35ee1013f39b2b62135ab6ca4355a1b3b5a448f69355b17a62ee65a2fad7b90987f3d1fefefa596dbc8e2e92629c8a5d71648d707cdeb5c6b27a4c57b5f
+"ignore@npm:7.0.17":
+  version: 7.0.17
+  resolution: "ignore@npm:7.0.17"
+  checksum: 10/51f2101fc8fe56f9a12ceb2868b213b34864cc02fc2af17bd3b84486c0410382794fab06281fffc3e7c043d60c9dd1ef290e6489c553e3ae1b08289ca519ac58
   languageName: node
   linkType: hard
 
@@ -7450,9 +7450,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"renovate@npm:45.11.2":
-  version: 45.11.2
-  resolution: "renovate@npm:45.11.2"
+"renovate@npm:45.12.1":
+  version: 45.12.1
+  resolution: "renovate@npm:45.12.1"
   dependencies:
     "@aws-sdk/client-codecommit": "npm:3.1176.0"
     "@aws-sdk/client-ec2": "npm:3.1176.0"
@@ -7530,7 +7530,7 @@ __metadata:
     got: "npm:16.2.0"
     graph-data-structure: "npm:4.5.0"
     handlebars: "npm:4.7.10"
-    ignore: "npm:7.0.16"
+    ignore: "npm:7.0.17"
     ini: "npm:6.0.0"
     json-dup-key-validator: "npm:1.0.3"
     json-stringify-pretty-compact: "npm:4.0.0"
@@ -7586,7 +7586,7 @@ __metadata:
   bin:
     renovate: dist/renovate.js
     renovate-config-validator: dist/config-validator.js
-  checksum: 10/14b7cde5360fc7b94d595efccce19b128e0cbff4663a4d9eff2b912092cc915a281ede114e0e1092dd3b59207a58c0c81b9b125651bfbfc2c9376b29809b22e8
+  checksum: 10/099096239a9981691f10dda522cd42157e96555e72436a03c4f7586fd21ef3f03132b5c0ef4af4f3974e7bd8565eec99dd42873b96f3a4fa867e40a8f1b3a4ff
   languageName: node
   linkType: hard
 
