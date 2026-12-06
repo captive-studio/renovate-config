@@ -508,7 +508,7 @@ __metadata:
     markdown-magic-subpackage-list: "npm:2.1.0"
     npm-run-all2: "npm:9.1.0"
     prettier: "npm:3.10.2"
-    renovate: "npm:45.8.0"
+    renovate: "npm:45.9.1"
     vite: "npm:8.4.1"
     vitest: "npm:5.1.2"
   languageName: unknown
@@ -2038,9 +2038,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@renovatebot/base-image@npm:14.5.0":
-  version: 14.5.0
-  resolution: "@renovatebot/base-image@npm:14.5.0"
+"@renovatebot/base-image@npm:14.6.0":
+  version: 14.6.0
+  resolution: "@renovatebot/base-image@npm:14.6.0"
   dependencies:
     "@containerbase/base": "npm:15.1.1"
   peerDependencies:
@@ -2048,7 +2048,7 @@ __metadata:
   peerDependenciesMeta:
     zod:
       optional: true
-  checksum: 10/ea6a5489288039c12a609d13dca3e04943c15a3501f4b1d85659fc5475c00b897a2664e5aa0f28b4978fd471dae08a434200a83922eb1c5798f8dfcf1ea5e7d2
+  checksum: 10/eb7bd3416c8a523546d59f9f35107efbae8561b61f7a8e16201b6d06fd4e10d5a5fd48b196984fcf1e0acd4de0f7e92c43b26474cc9908bce70198f8d068b5c5
   languageName: node
   linkType: hard
 
@@ -3435,12 +3435,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"cronstrue@npm:3.46.0":
-  version: 3.46.0
-  resolution: "cronstrue@npm:3.46.0"
+"cronstrue@npm:3.48.0":
+  version: 3.48.0
+  resolution: "cronstrue@npm:3.48.0"
   bin:
     cronstrue: bin/cli.js
-  checksum: 10/af8ca6fe5d7b8385c4e58656ce15b208d54f1ee88032746b6570a1f79866cf9dae74075a569ac50750a8e9a90aa0b3b71fae31ee6e75f97fff379bd9f0eddd9b
+  checksum: 10/3fa8ecfcd755c5792f88eabfd830add143b33562589c0d2e4e2375fa989b3a9ca7ba08053a1033dcbe88abe13be5d814e4c8ed2d76b6b28a0b9ae97e10a1c268
   languageName: node
   linkType: hard
 
@@ -7450,9 +7450,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"renovate@npm:45.8.0":
-  version: 45.8.0
-  resolution: "renovate@npm:45.8.0"
+"renovate@npm:45.9.1":
+  version: 45.9.1
+  resolution: "renovate@npm:45.9.1"
   dependencies:
     "@aws-sdk/client-codecommit": "npm:3.1176.0"
     "@aws-sdk/client-ec2": "npm:3.1176.0"
@@ -7485,7 +7485,7 @@ __metadata:
     "@pnpm/parse-overrides": "npm:1001.0.4"
     "@qnighy/marshal": "npm:0.1.3"
     "@redis/client": "npm:6.4.0"
-    "@renovatebot/base-image": "npm:14.5.0"
+    "@renovatebot/base-image": "npm:14.6.0"
     "@renovatebot/detect-tools": "npm:5.0.0"
     "@renovatebot/good-enough-parser": "npm:4.0.3"
     "@renovatebot/osv-offline": "npm:4.5.11"
@@ -7508,7 +7508,7 @@ __metadata:
     commander: "npm:15.1.0"
     common-tags: "npm:1.8.2"
     croner: "npm:10.0.1"
-    cronstrue: "npm:3.46.0"
+    cronstrue: "npm:3.48.0"
     deepmerge: "npm:4.3.1"
     dequal: "npm:2.0.3"
     detect-indent: "npm:7.0.2"
@@ -7586,7 +7586,7 @@ __metadata:
   bin:
     renovate: dist/renovate.js
     renovate-config-validator: dist/config-validator.js
-  checksum: 10/68940e73674d6305d1316fdff7afd60f4201cd08f986b1c06bb887130a85688e25cdd19fdfb0b54b6d0f4d308f5a9c58615d1aa1b296f6e8acd4ed88ac792b08
+  checksum: 10/0b50c74641980879c017b2f7d2f3cec04aa4cc554f4c51a1e8bbe1d00b7828bbd0d8fc7e834e77a4ed797f6d385c3b24b9e6643033e4951216e612694d706bb4
   languageName: node
   linkType: hard
 
