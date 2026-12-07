@@ -508,7 +508,7 @@ __metadata:
     markdown-magic-subpackage-list: "npm:2.1.0"
     npm-run-all2: "npm:9.1.0"
     prettier: "npm:3.10.2"
-    renovate: "npm:45.12.1"
+    renovate: "npm:45.15.3"
     vite: "npm:8.4.1"
     vitest: "npm:5.1.2"
   languageName: unknown
@@ -1512,10 +1512,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@one-ini/wasm@npm:0.2.1":
-  version: 0.2.1
-  resolution: "@one-ini/wasm@npm:0.2.1"
-  checksum: 10/f7e9c86e77160aac3aad738d8f7c13f66a3f29126566bf9d58217100f94754afcb0253dad4b8e3e956380304daffb367fd5b9494a6d2443647b141dfa9223868
+"@one-ini/wasm@npm:0.2.3":
+  version: 0.2.3
+  resolution: "@one-ini/wasm@npm:0.2.3"
+  checksum: 10/12cf0b32abdacfd61d92dae43aa56c1a5b7d3f887ff2400d26bb823e0240b2dca10a1220d9e3f649d9376a13a6a4a8bac8c7f6a93938c960ea78041c1148a9fb
   languageName: node
   linkType: hard
 
@@ -2076,27 +2076,27 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@renovatebot/osv-offline-db@npm:4.5.11":
-  version: 4.5.11
-  resolution: "@renovatebot/osv-offline-db@npm:4.5.11"
+"@renovatebot/osv-offline-db@npm:4.5.13":
+  version: 4.5.13
+  resolution: "@renovatebot/osv-offline-db@npm:4.5.13"
   dependencies:
     "@containerbase/base": "npm:^15.0.0"
     debug: "npm:^4.4.3"
-  checksum: 10/70253edc1a5d0357b7ba3ff6e4e5fa43062985d43cbad02200320c3190cfd377634a8cfe46b448b1c2b47c4ef90806b03ecb3d350e974a3b52192c50e9ca76c5
+  checksum: 10/68888414e1ba72e308daa2b9cc28fe2fc93cb2a8b452435b4ea5a9fdcc62cd769df6c93c789cc0ca5613bddebeab4636c59aa5292c0f13eae52ff9897e9672d0
   languageName: node
   linkType: hard
 
-"@renovatebot/osv-offline@npm:4.5.11":
-  version: 4.5.11
-  resolution: "@renovatebot/osv-offline@npm:4.5.11"
+"@renovatebot/osv-offline@npm:4.5.13":
+  version: 4.5.13
+  resolution: "@renovatebot/osv-offline@npm:4.5.13"
   dependencies:
-    "@renovatebot/osv-offline-db": "npm:4.5.11"
+    "@renovatebot/osv-offline-db": "npm:4.5.13"
     fs-extra: "npm:^11.4.1"
     got: "npm:^15.1.0"
     luxon: "npm:^3.7.2"
     ms: "npm:^2.1.3"
     yauzl: "npm:^3.4.0"
-  checksum: 10/e19f0db80d31eedcb71b721b48bf92993dcc602a06bb1b2ee95d5598444a12caef4cd69f0495cee38b14d0503a149b3793cecfabff6b6136acbca79f4a2e7972
+  checksum: 10/3b8474d8090f7c8c4457ab1dad9e307b3c4add34a8d6728c092451578d450b147c764127596c0774bdc5851032945840d26fde543b8772d0dff994f2474fadd1
   languageName: node
   linkType: hard
 
@@ -3351,13 +3351,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"commander@npm:^14.0.3":
-  version: 14.0.3
-  resolution: "commander@npm:14.0.3"
-  checksum: 10/dfa9ebe2a433d277de5cb0252d23b10a543d245d892db858d23b516336a835c50fd4f52bee4cd13c705cc8acb6f03dc632c73dd806f7d06d3353eb09953dd17a
-  languageName: node
-  linkType: hard
-
 "commander@npm:~2.1.0":
   version: 2.1.0
   resolution: "commander@npm:2.1.0"
@@ -3428,19 +3421,19 @@ __metadata:
   languageName: node
   linkType: hard
 
-"croner@npm:10.0.1":
-  version: 10.0.1
-  resolution: "croner@npm:10.0.1"
-  checksum: 10/583b2e2d9dd56e23d423ec93fe1a9ab48637340a9ed301f9f65489fcba4d587dd54c72fbbeb5a707f237edce933771dd8c874fd372801cb0cbfe69a6efa1a053
+"croner@npm:11.0.1":
+  version: 11.0.1
+  resolution: "croner@npm:11.0.1"
+  checksum: 10/ceeee2c2183186b65c0410711d8082b3dfb88b31af34538c6b4bfebe6f0f12073437f230974fec7bba8a04baf2ab8af2f6f7753b1d2a2befb7bcc548889ff131
   languageName: node
   linkType: hard
 
-"cronstrue@npm:3.50.0":
-  version: 3.50.0
-  resolution: "cronstrue@npm:3.50.0"
+"cronstrue@npm:3.51.0":
+  version: 3.51.0
+  resolution: "cronstrue@npm:3.51.0"
   bin:
     cronstrue: bin/cli.js
-  checksum: 10/a73ca2036fabffb31f27487039bcc083303c65d2623cf0c796a92d6d96cb40ada8be23639e01404e0052573ce56f611446d406af5140ac98d5c8efbf11893d7e
+  checksum: 10/dac459ef3503bb890d60d88c99421f49f945e829787191a53eb8024180cbed12f54792222259cfafbad6b4d6a3aaf221f612bbb9c8a9eb4490045e36769770e6
   languageName: node
   linkType: hard
 
@@ -3879,17 +3872,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"editorconfig@npm:3.0.2":
-  version: 3.0.2
-  resolution: "editorconfig@npm:3.0.2"
+"editorconfig@npm:4.0.1":
+  version: 4.0.1
+  resolution: "editorconfig@npm:4.0.1"
   dependencies:
-    "@one-ini/wasm": "npm:0.2.1"
-    commander: "npm:^14.0.3"
-    minimatch: "npm:~10.2.4"
-    semver: "npm:^7.7.4"
+    "@one-ini/wasm": "npm:0.2.3"
+    commander: "npm:^15.1.0"
+    minimatch: "npm:~11.0.5"
+    semver: "npm:^7.8.6"
   bin:
     editorconfig: bin/editorconfig
-  checksum: 10/1c1a88cbf61f906e6e803bdf275a45fc515ab2821b90643e6124c82ab18fe36b430b74d1447d72da5ce0c37f646a0e2e46a6bbe32490bb49446088e93a45a6a9
+  checksum: 10/0c9cdc32339296e7d322692d17652fbeb10b99c460b7839fb73f88a422ee6f2b478f6fe789c02f37d57e03b71a8485343e6dc81b36413da1508bbc36a435fa70
   languageName: node
   linkType: hard
 
@@ -3900,10 +3893,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"emoji-regex@npm:10.6.0":
-  version: 10.6.0
-  resolution: "emoji-regex@npm:10.6.0"
-  checksum: 10/98cc0b0e1daed1ed25afbf69dcb921fee00f712f51aab93aa1547e4e4e8171725cc4f0098aaa645b4f611a19da11ec9f4623eb6ff2b72314b39a8f2ae7c12bf2
+"emoji-regex@npm:11.0.0":
+  version: 11.0.0
+  resolution: "emoji-regex@npm:11.0.0"
+  checksum: 10/3cfa04ef75942ea740664919186fc99697855c50436ce3b0390c6692f9ce599aca798579215ceac874088a16e814aad8851fb0de6233ecf7060892e577f458f5
   languageName: node
   linkType: hard
 
@@ -4274,13 +4267,6 @@ __metadata:
     es5-ext: "npm:^0.10.64"
     type: "npm:^2.7.3"
   checksum: 10/bca1c50a5438c6fc137bddfac66aa8af9e1192042c3828c151ba5583345fa0edffc8734ceb9d4ddc0ac7f69e467e4b5a3c042934fc8b4b0cb92122f188e14988
-  languageName: node
-  linkType: hard
-
-"eventemitter3@npm:^5.0.4":
-  version: 5.0.4
-  resolution: "eventemitter3@npm:5.0.4"
-  checksum: 10/54f5c8c543650d65f92d03dbef1bb73a682a920490c44699ad8f863a6b19bbca42fb7409aa09ca09cb98a44149d9a7bc1dffd55ca88a740bd928c7be0ad666a0
   languageName: node
   linkType: hard
 
@@ -6512,7 +6498,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"minimatch@npm:^10.2.2, minimatch@npm:~10.2.4":
+"minimatch@npm:^10.2.2":
   version: 10.2.6
   resolution: "minimatch@npm:10.2.6"
   dependencies:
@@ -6521,7 +6507,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"minimatch@npm:^11.0.5":
+"minimatch@npm:^11.0.5, minimatch@npm:~11.0.5":
   version: 11.0.10
   resolution: "minimatch@npm:11.0.10"
   dependencies:
@@ -7016,13 +7002,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"p-queue@npm:9.3.5":
-  version: 9.3.5
-  resolution: "p-queue@npm:9.3.5"
-  dependencies:
-    eventemitter3: "npm:^5.0.4"
-    p-timeout: "npm:^7.0.0"
-  checksum: 10/79e6b9b7735d3ca8d8020aa52f872da67ea58c0d982bcbf7323a44a50b075fe6568c9b11d2a8e63a53abd6ec320aa63864104cc6566ac2ebf3896918a4d290b5
+"p-queue@npm:10.0.0":
+  version: 10.0.0
+  resolution: "p-queue@npm:10.0.0"
+  checksum: 10/6189a18ba7e19d38c2a555b4f81e91156863adb2d4aeb5457424cca0db2579092370a821f32876d991375e5f787419e960fc809efb265b1402b743d12832c7c9
   languageName: node
   linkType: hard
 
@@ -7030,13 +7013,6 @@ __metadata:
   version: 8.1.1
   resolution: "p-throttle@npm:8.1.1"
   checksum: 10/238ee71876636223b7a95a28e81f79ebb9b360c0de9146fd608b9da02a3e65749a8b8c15a2272a07e98cdbe3aeb937a99f8194d2280ab1cc7f43d0caf6b2ebb4
-  languageName: node
-  linkType: hard
-
-"p-timeout@npm:^7.0.0":
-  version: 7.0.2
-  resolution: "p-timeout@npm:7.0.2"
-  checksum: 10/bff40b953f049addc1748cad5d3614a653a1f3b26b20fc7c6acb8d0d64594569769447d6942f52e139453c205739a7206c5efa66e5ec5d4377907aefda54b481
   languageName: node
   linkType: hard
 
@@ -7450,9 +7426,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"renovate@npm:45.12.1":
-  version: 45.12.1
-  resolution: "renovate@npm:45.12.1"
+"renovate@npm:45.15.3":
+  version: 45.15.3
+  resolution: "renovate@npm:45.15.3"
   dependencies:
     "@aws-sdk/client-codecommit": "npm:3.1176.0"
     "@aws-sdk/client-ec2": "npm:3.1176.0"
@@ -7488,7 +7464,7 @@ __metadata:
     "@renovatebot/base-image": "npm:14.6.2"
     "@renovatebot/detect-tools": "npm:5.0.0"
     "@renovatebot/good-enough-parser": "npm:4.0.3"
-    "@renovatebot/osv-offline": "npm:4.5.11"
+    "@renovatebot/osv-offline": "npm:4.5.13"
     "@renovatebot/pep440": "npm:6.0.1"
     "@renovatebot/pgp": "npm:2.0.6"
     "@renovatebot/ruby-semver": "npm:6.0.0"
@@ -7507,15 +7483,15 @@ __metadata:
     clean-git-ref: "npm:2.0.1"
     commander: "npm:15.1.0"
     common-tags: "npm:1.8.2"
-    croner: "npm:10.0.1"
-    cronstrue: "npm:3.50.0"
+    croner: "npm:11.0.1"
+    cronstrue: "npm:3.51.0"
     deepmerge: "npm:4.3.1"
     dequal: "npm:2.0.3"
     detect-indent: "npm:7.0.2"
     diff: "npm:9.0.0"
-    editorconfig: "npm:3.0.2"
+    editorconfig: "npm:4.0.1"
     email-addresses: "npm:5.0.0"
-    emoji-regex: "npm:10.6.0"
+    emoji-regex: "npm:11.0.0"
     emojibase: "npm:17.0.0"
     emojibase-regex: "npm:17.0.0"
     execa: "npm:10.2.1"
@@ -7549,7 +7525,7 @@ __metadata:
     openpgp: "npm:6.3.3"
     p-all: "npm:5.0.1"
     p-map: "npm:7.1.1"
-    p-queue: "npm:9.3.5"
+    p-queue: "npm:10.0.0"
     p-throttle: "npm:8.1.1"
     parse-link-header: "npm:2.0.0"
     prettier: "npm:3.10.1"
@@ -7569,7 +7545,7 @@ __metadata:
     slugify: "npm:1.6.9"
     source-map-support: "npm:0.5.21"
     strip-json-comments: "npm:5.1.0"
-    tar: "npm:7.5.23"
+    tar: "npm:8.0.2"
     toml-eslint-parser: "npm:1.0.3"
     upath: "npm:3.0.8"
     url-join: "npm:5.2.0"
@@ -7586,7 +7562,7 @@ __metadata:
   bin:
     renovate: dist/renovate.js
     renovate-config-validator: dist/config-validator.js
-  checksum: 10/099096239a9981691f10dda522cd42157e96555e72436a03c4f7586fd21ef3f03132b5c0ef4af4f3974e7bd8565eec99dd42873b96f3a4fa867e40a8f1b3a4ff
+  checksum: 10/0d1dfa644e3656e472340329f55c13dfad9e2b1560dc168ab15e043eef180ee0df5ad208fedad406de5041cd56ed316f0a27a971703fc5d7333ceaf596c3ede0
   languageName: node
   linkType: hard
 
@@ -7820,7 +7796,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"semver@npm:7.8.6, semver@npm:^7.0.0, semver@npm:^7.3.2, semver@npm:^7.3.5, semver@npm:^7.7.4, semver@npm:^7.8.5, semver@npm:^7.8.6":
+"semver@npm:7.8.6, semver@npm:^7.0.0, semver@npm:^7.3.2, semver@npm:^7.3.5, semver@npm:^7.8.5, semver@npm:^7.8.6":
   version: 7.8.6
   resolution: "semver@npm:7.8.6"
   bin:
@@ -8152,16 +8128,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tar@npm:7.5.23":
-  version: 7.5.23
-  resolution: "tar@npm:7.5.23"
-  dependencies:
-    "@isaacs/fs-minipass": "npm:^4.0.0"
-    chownr: "npm:^3.0.0"
-    minipass: "npm:^7.1.2"
-    minizlib: "npm:^3.1.0"
-    yallist: "npm:^5.0.0"
-  checksum: 10/b8550890576aa494ae1e3bfa85040bb302fb592fd9c64de9972c937ee9a54b3302cac5906d4c81cc0855eabd23b8ef3d0f0d90e499d9d7bc8d17fed3aa81d4f1
+"tar@npm:8.0.2":
+  version: 8.0.2
+  resolution: "tar@npm:8.0.2"
+  checksum: 10/18b840fa41443597a2d0e372550336e95f1aef4cea7618ca8832b279361cfbe5b3048ddec32f8a7361ca18a8deedad8ddedf4f8c168f5062017ad8d6dc629f53
   languageName: node
   linkType: hard
 
