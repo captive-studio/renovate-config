@@ -95,8 +95,8 @@ GEM
     pastel (0.8.0)
       tty-color (~> 0.5)
     path_expander (2.0.1)
-    prism (2.1.0)
-    prism (2.1.0-arm64-darwin)
+    prism (2.2.0)
+    prism (2.2.0-arm64-darwin)
     public_suffix (7.1.0)
     racc (1.8.1)
     rack (3.2.9)
@@ -281,8 +281,8 @@ CHECKSUMS
   parser (3.3.14.0) sha256=62f8f76af7b919425ee2d811880e9dcb8011ab40bfd59970dfb583141697e58f
   pastel (0.8.0) sha256=481da9fb7d2f6e6b1a08faf11fa10363172dc40fd47848f096ae21209f805a75
   path_expander (2.0.1) sha256=2de201164bff4719cc4d0b3767286e9977cc832a59c4d70abab571ec86cb41e4
-  prism (2.1.0) sha256=1c0a7c6dea0e93183390fb123f007564dbe663198e2f86ad87204151147601f3
-  prism (2.1.0-arm64-darwin) sha256=2d0c2e3e011cfd89c041940907d3ff3def379d7b0f2ba158d1d42238e8ad8afc
+  prism (2.2.0) sha256=34e8bfae4d247e14d24e21b3db8486745d3e6683582d5103ceff6372f674d1c1
+  prism (2.2.0-arm64-darwin) sha256=df4b99c09e5e5289c7208ac32fd2fa0b92a86abc921a216993374f21c17696dd
   public_suffix (7.1.0) sha256=065ce917c650e71ed3b79f29f950cc64bcec8bf360baf664e0d850a8f3d79db9
   racc (1.8.1) sha256=4a7f6929691dbec8b5209a0b373bc2614882b55fc5d2e447a21aaa691303d62f
   rack (3.2.9) sha256=8235c1d08f0c461bedcff4413bbeba888173e5b09e1332ae951c98f0ee460dcc
