@@ -538,8 +538,8 @@ __metadata:
   linkType: hard
 
 "@containerbase/base@npm:^15.0.0":
-  version: 15.1.18
-  resolution: "@containerbase/base@npm:15.1.18"
+  version: 15.1.19
+  resolution: "@containerbase/base@npm:15.1.19"
   dependencies:
     semver: "npm:^7.8.5"
   peerDependencies:
@@ -547,7 +547,7 @@ __metadata:
   peerDependenciesMeta:
     zod:
       optional: true
-  checksum: 10/f09379e85960a44cfc9a56df3708faf7cf7e85798d6f931e97e053831ae7ed81be375b843375f64fc7b4dd833b469eb6532f2b5025fe3b1b7676b9f4d27a03a8
+  checksum: 10/5320aa4c8b036b7c430aac06a9299d51f77c3eff808c5cd1b0fd8d9c1ea636960d09cf8bf69d7794682775a9e684beef4c87a35e008f667a0711883cadef954a
   languageName: node
   linkType: hard
 
@@ -7079,11 +7079,11 @@ __metadata:
   linkType: hard
 
 "parse-path@npm:^7.0.0":
-  version: 7.1.1
-  resolution: "parse-path@npm:7.1.1"
+  version: 7.1.2
+  resolution: "parse-path@npm:7.1.2"
   dependencies:
     protocols: "npm:^2.0.0"
-  checksum: 10/37e5ce82f3d71f99b5de088d436f08ca6dbab3590fbdb8a0b8aedfd65fe1d9e0c1a8838d8623ee70d8ceb089cb9c14262d6088aa6541a05a19e4e091ec8c2560
+  checksum: 10/68441f063d099402fb42d9eeeeec4d8c8121e0e24fb5385c4b8d947d326d29451c4e30f4a04d7d0ff68187b26e4c1395623d4dacdef3ce946cedd4f26008ccde
   languageName: node
   linkType: hard
 
