@@ -70,7 +70,7 @@
     "npm-run-all2": "9.1.0",
     "prettier": "3.10.2",
     "renovate": "45.19.2",
-    "vite": "8.4.1",
+    "vite": "8.4.2",
     "vitest": "5.1.2"
   },
   "packageManager": "yarn@4.19.0",
