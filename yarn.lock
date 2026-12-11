@@ -508,7 +508,7 @@ __metadata:
     markdown-magic-subpackage-list: "npm:2.1.0"
     npm-run-all2: "npm:9.1.0"
     prettier: "npm:3.10.2"
-    renovate: "npm:45.20.7"
+    renovate: "npm:45.21.0"
     vite: "npm:8.4.2"
     vitest: "npm:5.1.2"
   languageName: unknown
@@ -3418,12 +3418,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"cronstrue@npm:3.53.0":
-  version: 3.53.0
-  resolution: "cronstrue@npm:3.53.0"
+"cronstrue@npm:3.54.0":
+  version: 3.54.0
+  resolution: "cronstrue@npm:3.54.0"
   bin:
     cronstrue: bin/cli.js
-  checksum: 10/401a0ff7b86b0853690bc8c8b064273671fc9fc42c2420dca0f46728bd31c560c2edce064e7099fabd5a523897a2ba1eda6f68e1c1ba888c0038aadb7574a8b3
+  checksum: 10/c8d976cc23a6266379458214e5955c4b132d1a1ebb2fcec49d8cc21b085a1c809549206d13ca07df2202e9fe2b24c71d80cba5de19e291a45d174f5a483e620f
   languageName: node
   linkType: hard
 
@@ -7423,9 +7423,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"renovate@npm:45.20.7":
-  version: 45.20.7
-  resolution: "renovate@npm:45.20.7"
+"renovate@npm:45.21.0":
+  version: 45.21.0
+  resolution: "renovate@npm:45.21.0"
   dependencies:
     "@aws-sdk/client-codecommit": "npm:3.1176.0"
     "@aws-sdk/client-ec2": "npm:3.1176.0"
@@ -7481,7 +7481,7 @@ __metadata:
     commander: "npm:15.1.0"
     common-tags: "npm:1.8.2"
     croner: "npm:11.0.1"
-    cronstrue: "npm:3.53.0"
+    cronstrue: "npm:3.54.0"
     deepmerge: "npm:4.3.1"
     dequal: "npm:2.0.3"
     detect-indent: "npm:7.0.2"
@@ -7559,7 +7559,7 @@ __metadata:
   bin:
     renovate: dist/renovate.js
     renovate-config-validator: dist/config-validator.js
-  checksum: 10/584fb10764b7949b86b8ca49a2b01ac156061293e2271f38a8b29742bae0ce0359e40a3985fe9b38342802ebf6de472df1df994b1bbcc27e4e2eb8674c33b78a
+  checksum: 10/c8961f4b531cb67da32c5c8382fb4a110fcb2c80973e9252f726b2cfdd4ff0462ce6f69d038f95a1bf8aed7463d410c6c026fa553246b86b51d7fdf19b6e9cc8
   languageName: node
   linkType: hard
 
