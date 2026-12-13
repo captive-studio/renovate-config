@@ -508,7 +508,7 @@ __metadata:
     markdown-magic-subpackage-list: "npm:2.1.0"
     npm-run-all2: "npm:9.1.0"
     prettier: "npm:3.10.2"
-    renovate: "npm:45.26.1"
+    renovate: "npm:45.27.0"
     vite: "npm:8.4.2"
     vitest: "npm:5.1.2"
   languageName: unknown
@@ -7436,9 +7436,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"renovate@npm:45.26.1":
-  version: 45.26.1
-  resolution: "renovate@npm:45.26.1"
+"renovate@npm:45.27.0":
+  version: 45.27.0
+  resolution: "renovate@npm:45.27.0"
   dependencies:
     "@aws-sdk/client-codecommit": "npm:3.1176.0"
     "@aws-sdk/client-ec2": "npm:3.1176.0"
@@ -7572,7 +7572,7 @@ __metadata:
   bin:
     renovate: dist/renovate.js
     renovate-config-validator: dist/config-validator.js
-  checksum: 10/8a831994c9be4ca824b47692723fe73a869e763138003692e775a31670db853b035ce577f827e2bd4c0db7cc11972c79c864be6b2e42483a90605bdcfc9021a3
+  checksum: 10/79bd004d5bb2d201c85a2e413b50e198705d9a91071123e1b5215b277630e06ef019bb3e6650d7c18970bde2b9aea86656ae26b82f8ca5edc7655b7cf919aab3
   languageName: node
   linkType: hard
 
