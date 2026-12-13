@@ -508,7 +508,7 @@ __metadata:
     markdown-magic-subpackage-list: "npm:2.1.0"
     npm-run-all2: "npm:9.1.0"
     prettier: "npm:3.10.2"
-    renovate: "npm:45.27.0"
+    renovate: "npm:45.28.5"
     vite: "npm:8.4.2"
     vitest: "npm:5.1.2"
   languageName: unknown
@@ -1593,15 +1593,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@opentelemetry/instrumentation-bunyan@npm:0.70.0":
-  version: 0.70.0
-  resolution: "@opentelemetry/instrumentation-bunyan@npm:0.70.0"
+"@opentelemetry/instrumentation-bunyan@npm:0.71.1":
+  version: 0.71.1
+  resolution: "@opentelemetry/instrumentation-bunyan@npm:0.71.1"
   dependencies:
-    "@opentelemetry/instrumentation": "npm:^0.301.0"
+    "@opentelemetry/instrumentation": "npm:^0.302.0"
     "@opentelemetry/semantic-conventions": "npm:^1.41.1"
   peerDependencies:
     "@opentelemetry/api": ^1.10.0
-  checksum: 10/fb99c50e3e624895a4d58c650713279b1e4863607dae05799b5d607f7d54197c2fcdecb14d2ce99fa0d8871d1a7113f7c87e1dee61d21350cf4060b742f9f23f
+  checksum: 10/010426cba7af2a22cfedcc1dd2c6851f9418d4ca9152b5dad09513b735978b65c3438de41216666edd6417c5f2e41181e7327e58cfe9b0865db81c7f8a2ce5d0
   languageName: node
   linkType: hard
 
@@ -1620,20 +1620,20 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@opentelemetry/instrumentation-redis@npm:0.73.0":
-  version: 0.73.0
-  resolution: "@opentelemetry/instrumentation-redis@npm:0.73.0"
+"@opentelemetry/instrumentation-redis@npm:0.74.1":
+  version: 0.74.1
+  resolution: "@opentelemetry/instrumentation-redis@npm:0.74.1"
   dependencies:
-    "@opentelemetry/instrumentation": "npm:^0.301.0"
+    "@opentelemetry/instrumentation": "npm:^0.302.0"
     "@opentelemetry/redis-common": "npm:^0.39.0"
     "@opentelemetry/semantic-conventions": "npm:^1.27.0"
   peerDependencies:
     "@opentelemetry/api": ^1.10.0
-  checksum: 10/7be964983274dcc16b2733ac91736d0dacb39879ffb944b715b21fd4952719c8480f87982523fe9404b0dc50669889ad12bbe9cdefdb3b573be1a82596845b05
+  checksum: 10/b03306583e40231f6c87cc72f93ed243de07b38b43eca51b2b7818c8599079f8c35ca7e9775316e4c42f9839a2fa5fb04ce37e4302e842b184020e3014880835
   languageName: node
   linkType: hard
 
-"@opentelemetry/instrumentation@npm:0.302.0":
+"@opentelemetry/instrumentation@npm:0.302.0, @opentelemetry/instrumentation@npm:^0.302.0":
   version: 0.302.0
   resolution: "@opentelemetry/instrumentation@npm:0.302.0"
   dependencies:
@@ -1643,18 +1643,6 @@ __metadata:
   peerDependencies:
     "@opentelemetry/api": ">=1.10.0 <1.11.0"
   checksum: 10/744022915eda3cb2b66ecb36fd7f8961be8bc1730351172ceebd0e974d7f5a91ffbc6989997e9f9d6f494b003fc40c7006d39b4b272650e5aa214403dac70cc8
-  languageName: node
-  linkType: hard
-
-"@opentelemetry/instrumentation@npm:^0.301.0":
-  version: 0.301.2
-  resolution: "@opentelemetry/instrumentation@npm:0.301.2"
-  dependencies:
-    import-in-the-middle: "npm:^3.0.0"
-    require-in-the-middle: "npm:^8.0.0"
-  peerDependencies:
-    "@opentelemetry/api": ">=1.10.0 <1.11.0"
-  checksum: 10/c849cb57aeecea63d17a292235386c2444be754fcde3f505ac4ba385dffd6b2c131fa50a9f8f34c4b8a0294524ac37655a605f71e4105625ba93b33e05fc17e8
   languageName: node
   linkType: hard
 
@@ -1706,42 +1694,42 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@opentelemetry/resource-detector-aws@npm:3.1.0":
-  version: 3.1.0
-  resolution: "@opentelemetry/resource-detector-aws@npm:3.1.0"
+"@opentelemetry/resource-detector-aws@npm:3.2.1":
+  version: 3.2.1
+  resolution: "@opentelemetry/resource-detector-aws@npm:3.2.1"
   dependencies:
     "@opentelemetry/core": "npm:^3.0.0"
     "@opentelemetry/resources": "npm:^3.0.0"
     "@opentelemetry/semantic-conventions": "npm:^1.27.0"
   peerDependencies:
     "@opentelemetry/api": ^1.10.0
-  checksum: 10/aac003772d109940d6cb54379a57f759a3847a8aab8e26db2716b36a8b9a912e0467ba5735bb592e90559f94c0ce7250458c6ebb9aeb858c5ed3307c4cd6e0a7
+  checksum: 10/55508be5ae47b80cbfc5df06625e82695cea6a44ea8c9d8d267ecc4e84b6c54d7fc02a02010192ad53563d5c3bee35222dda105801617c9891f79f15e3cc9182
   languageName: node
   linkType: hard
 
-"@opentelemetry/resource-detector-azure@npm:0.33.0":
-  version: 0.33.0
-  resolution: "@opentelemetry/resource-detector-azure@npm:0.33.0"
+"@opentelemetry/resource-detector-azure@npm:0.34.1":
+  version: 0.34.1
+  resolution: "@opentelemetry/resource-detector-azure@npm:0.34.1"
   dependencies:
     "@opentelemetry/core": "npm:^3.0.0"
     "@opentelemetry/resources": "npm:^3.0.0"
     "@opentelemetry/semantic-conventions": "npm:^1.37.0"
   peerDependencies:
     "@opentelemetry/api": ^1.10.0
-  checksum: 10/58eb6294e1a2bc6c7fa516075d697f46a49d448a0c8d36250f983462228537ffd693d365b9bc35ce8d57d51ddebc5339fac7fed47434ddb953094d61e0f0f0fd
+  checksum: 10/5f634b3f96139fe02eb978c03e924820afcd2bb509b0c440101194fb3a12ad4f2126a193fc2347376815ca50e38fbd46469e29e37ea0a26da46581d2767124d7
   languageName: node
   linkType: hard
 
-"@opentelemetry/resource-detector-gcp@npm:0.60.0":
-  version: 0.60.0
-  resolution: "@opentelemetry/resource-detector-gcp@npm:0.60.0"
+"@opentelemetry/resource-detector-gcp@npm:0.61.1":
+  version: 0.61.1
+  resolution: "@opentelemetry/resource-detector-gcp@npm:0.61.1"
   dependencies:
     "@opentelemetry/core": "npm:^3.0.0"
     "@opentelemetry/resources": "npm:^3.0.0"
     gcp-metadata: "npm:^8.0.0"
   peerDependencies:
     "@opentelemetry/api": ^1.10.0
-  checksum: 10/2469df6a34808e9513ee148f5d352e1f7f7a9a48451c17a5a5c1e3048412edd120d05689c853bc25bf843c016f6c677ce7f9ac7ce06d2b32571cf0b8e0f72c3c
+  checksum: 10/31895d277dc5c53a967f583a575e9c6c3d485051aee7520946f51be9844cd4ca8b1b726e97752da9479ec553730be79f585190ca9ad2b4b01bca793dcc07dfb0
   languageName: node
   linkType: hard
 
@@ -3430,12 +3418,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"cronstrue@npm:3.54.0":
-  version: 3.54.0
-  resolution: "cronstrue@npm:3.54.0"
+"cronstrue@npm:3.59.0":
+  version: 3.59.0
+  resolution: "cronstrue@npm:3.59.0"
   bin:
     cronstrue: bin/cli.js
-  checksum: 10/c8d976cc23a6266379458214e5955c4b132d1a1ebb2fcec49d8cc21b085a1c809549206d13ca07df2202e9fe2b24c71d80cba5de19e291a45d174f5a483e620f
+  checksum: 10/5d4ca37a26fe51ab309d4481292a086696e7a96215be0c4d9202b4b491d0b12ac16b3cfa3ff41caa5cf75300dd914a8e7ca4b7d459b4dc91a819c6716ed910b3
   languageName: node
   linkType: hard
 
@@ -7436,9 +7424,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"renovate@npm:45.27.0":
-  version: 45.27.0
-  resolution: "renovate@npm:45.27.0"
+"renovate@npm:45.28.5":
+  version: 45.28.5
+  resolution: "renovate@npm:45.28.5"
   dependencies:
     "@aws-sdk/client-codecommit": "npm:3.1176.0"
     "@aws-sdk/client-ec2": "npm:3.1176.0"
@@ -7457,13 +7445,13 @@ __metadata:
     "@opentelemetry/exporter-trace-otlp-http": "npm:0.302.0"
     "@opentelemetry/exporter-trace-otlp-proto": "npm:0.302.0"
     "@opentelemetry/instrumentation": "npm:0.302.0"
-    "@opentelemetry/instrumentation-bunyan": "npm:0.70.0"
+    "@opentelemetry/instrumentation-bunyan": "npm:0.71.1"
     "@opentelemetry/instrumentation-http": "npm:0.302.0"
-    "@opentelemetry/instrumentation-redis": "npm:0.73.0"
+    "@opentelemetry/instrumentation-redis": "npm:0.74.1"
     "@opentelemetry/otlp-transformer": "npm:0.302.0"
-    "@opentelemetry/resource-detector-aws": "npm:3.1.0"
-    "@opentelemetry/resource-detector-azure": "npm:0.33.0"
-    "@opentelemetry/resource-detector-gcp": "npm:0.60.0"
+    "@opentelemetry/resource-detector-aws": "npm:3.2.1"
+    "@opentelemetry/resource-detector-azure": "npm:0.34.1"
+    "@opentelemetry/resource-detector-gcp": "npm:0.61.1"
     "@opentelemetry/resource-detector-github": "npm:0.34.1"
     "@opentelemetry/resources": "npm:3.1.2"
     "@opentelemetry/sdk-trace": "npm:3.1.2"
@@ -7494,7 +7482,7 @@ __metadata:
     commander: "npm:15.1.0"
     common-tags: "npm:1.8.2"
     croner: "npm:11.0.1"
-    cronstrue: "npm:3.54.0"
+    cronstrue: "npm:3.59.0"
     deepmerge: "npm:4.3.1"
     dequal: "npm:2.0.3"
     detect-indent: "npm:7.0.2"
@@ -7555,7 +7543,7 @@ __metadata:
     slugify: "npm:1.6.9"
     source-map-support: "npm:0.5.21"
     strip-json-comments: "npm:5.1.0"
-    tar: "npm:8.1.0"
+    tar: "npm:8.1.2"
     toml-eslint-parser: "npm:1.0.3"
     upath: "npm:3.0.8"
     url-join: "npm:6.0.0"
@@ -7572,7 +7560,7 @@ __metadata:
   bin:
     renovate: dist/renovate.js
     renovate-config-validator: dist/config-validator.js
-  checksum: 10/79bd004d5bb2d201c85a2e413b50e198705d9a91071123e1b5215b277630e06ef019bb3e6650d7c18970bde2b9aea86656ae26b82f8ca5edc7655b7cf919aab3
+  checksum: 10/520402fe85402e61b7488ca3bd0d0dca45520fd24f99a136ccb1c90eb68a842ad6b2919f29a59b10c3e20bcbd2d8b3a07f04a65837559193eb05baf6c1561cb2
   languageName: node
   linkType: hard
 
@@ -8138,10 +8126,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tar@npm:8.1.0":
-  version: 8.1.0
-  resolution: "tar@npm:8.1.0"
-  checksum: 10/3735588dd77bb6b4276ecb978ad888846fed00b1c7487fca0a7eb80e05fc8b71823e5a330b2996d17631e0ec30d1127767227762bdb8c806c0fa86d584bbd4a4
+"tar@npm:8.1.2":
+  version: 8.1.2
+  resolution: "tar@npm:8.1.2"
+  checksum: 10/f1a8ead50728da51c3518b1027a7cbdbc0ae330165d16ce4f85287979252d5e5046c92fb90f0790123adf48b0d6fa3e777dda2fbe7098e4d8fda088fda36aa0b
   languageName: node
   linkType: hard
 
