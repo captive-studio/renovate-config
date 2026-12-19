@@ -510,7 +510,7 @@ __metadata:
     markdown-magic-subpackage-list: "npm:2.1.0"
     npm-run-all2: "npm:9.1.0"
     prettier: "npm:3.10.3"
-    renovate: "npm:45.38.0"
+    renovate: "npm:45.40.2"
     vite: "npm:8.4.4"
     vitest: "npm:5.1.2"
   languageName: unknown
@@ -525,9 +525,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@containerbase/base@npm:15.1.36":
-  version: 15.1.36
-  resolution: "@containerbase/base@npm:15.1.36"
+"@containerbase/base@npm:15.1.41":
+  version: 15.1.41
+  resolution: "@containerbase/base@npm:15.1.41"
   dependencies:
     semver: "npm:^7.8.5"
   peerDependencies:
@@ -535,7 +535,7 @@ __metadata:
   peerDependenciesMeta:
     zod:
       optional: true
-  checksum: 10/5f6c429428f762f201ff886167e22fafbcb6d7676cfc39c49ae66b541747e9dae2bc13d391742a673d2f4ea9a09880ede872dcb41dd19d3d6a6e009d41ac44bc
+  checksum: 10/9d2590a6fc93a95d4b14255418e190e4690556f79f719a4f6cd5b003d9d42c1a94d2f8d35a8549351d70ba8da358a461abb662a1a2fd72c09e90cc5f98cd51aa
   languageName: node
   linkType: hard
 
@@ -2072,17 +2072,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@renovatebot/base-image@npm:14.13.4":
-  version: 14.13.4
-  resolution: "@renovatebot/base-image@npm:14.13.4"
+"@renovatebot/base-image@npm:14.15.1":
+  version: 14.15.1
+  resolution: "@renovatebot/base-image@npm:14.15.1"
   dependencies:
-    "@containerbase/base": "npm:15.1.36"
+    "@containerbase/base": "npm:15.1.41"
   peerDependencies:
     zod: ^4.0.0
   peerDependenciesMeta:
     zod:
       optional: true
-  checksum: 10/ddb0902c64d12935c7f0c75a00d08b7886c82f0b023bf79b5b97c0af3326dea4923291fbed998a0e9d1c0aadeaef15f48581d0f5c9f18244876a0046bcce8c81
+  checksum: 10/d9cf9e577dfa1f2fc011372798a2880e9849953282d1711714766fbc830c7cf95648f601b0c6492e047592a5d7da2622105c0044686c9e4e8d56699f2c02bec2
   languageName: node
   linkType: hard
 
@@ -2290,12 +2290,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@simple-git/argv-parser@npm:3.1.2":
-  version: 3.1.2
-  resolution: "@simple-git/argv-parser@npm:3.1.2"
+"@simple-git/argv-parser@npm:3.1.3":
+  version: 3.1.3
+  resolution: "@simple-git/argv-parser@npm:3.1.3"
   dependencies:
     "@simple-git/args-pathspec": "npm:^1.0.4"
-  checksum: 10/551891456cf4ab35a80dd2b663482466f6557d4901fe5967698299a59d21739a164f1eff5de41aa975b3fc3c7ffe6598a01e5365051d59e22cb27f7bbcc9b811
+  checksum: 10/f4654b3ce90a8c6b7bf84d2d0f9040200b9ccb5068967460ed65c2314a08d388a3cd41fa5111000fa0b114d486210fd71adeae823c850f4e2fe8810f03184514
   languageName: node
   linkType: hard
 
@@ -3436,12 +3436,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"cronstrue@npm:3.66.0":
-  version: 3.66.0
-  resolution: "cronstrue@npm:3.66.0"
+"cronstrue@npm:3.67.0":
+  version: 3.67.0
+  resolution: "cronstrue@npm:3.67.0"
   bin:
     cronstrue: bin/cli.js
-  checksum: 10/2d6b4d97129a66380f70871eccb57d2ca3cf5d53907405fd7c0ab0d6c2cafe270a4526d06ecf9a0cd5ec7da9f6e5885cc8bcacc0afe2ca0d05149eb2334e8620
+  checksum: 10/74c4317e3ecf4ef5036375c081800b86833008e0f252ca475a04d0b34c31712220299172351b0d383e5091918a071a40b6a7c6d207d64a419fda9ce7d9d6d192
   languageName: node
   linkType: hard
 
@@ -4731,14 +4731,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"glob@npm:14.0.8":
-  version: 14.0.8
-  resolution: "glob@npm:14.0.8"
+"glob@npm:14.0.9":
+  version: 14.0.9
+  resolution: "glob@npm:14.0.9"
   dependencies:
     minimatch: "npm:^11.0.8"
     minipass: "npm:^7.1.3"
     path-scurry: "npm:^3.0.0"
-  checksum: 10/a6723352d1de76c017a9a9bb8196234858e949ea7fefba979cef20be757d8d9a1c2b0f9d3b3c6f20f85faf660f41be6d05c3a3102b9fbac69754dc93c7822d28
+  checksum: 10/4901bf7141a9ffc80d67f0700e74ae2c590aefb0742ff32ef1bd141da09d715be341d9d7d604befe3d2e8cdd83aeb56860b6efc26d79dc9a800c5b8d07025614
   languageName: node
   linkType: hard
 
@@ -6476,13 +6476,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"minimatch@npm:11.0.11":
-  version: 11.0.11
-  resolution: "minimatch@npm:11.0.11"
+"minimatch@npm:11.0.12":
+  version: 11.0.12
+  resolution: "minimatch@npm:11.0.12"
   dependencies:
     "@isaacs/nonrecursive-glob-match": "npm:^1.1.0"
     brace-expansion: "npm:^5.0.12"
-  checksum: 10/9858319e2b9e916005a35b332f833fcbcc5541b1b82b8fc97ac24119f16b3028121c5b8000a33bc3a606254ca7606885e16fff45e575eef6b6c7d2ad5f2b5a04
+  checksum: 10/e91cdc9fd73db09df01fac0265684b51afac62b45b99ffc4939f608b28ef6b2c4372d85e4ca3bf9198cd88c168edf385755746056842deeeec05befc5362867c
   languageName: node
   linkType: hard
 
@@ -6760,13 +6760,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"node-html-parser@npm:9.0.16":
-  version: 9.0.16
-  resolution: "node-html-parser@npm:9.0.16"
+"node-html-parser@npm:9.0.17":
+  version: 9.0.17
+  resolution: "node-html-parser@npm:9.0.17"
   dependencies:
     css-select: "npm:^5.1.0"
     entities: "npm:^8.0.0"
-  checksum: 10/8395dcabd7cb5a640d33b0d755b7984cdcd38f98b17005c06f2b2da43b1095f3ea9f6643a4944e4b8c33b3ad607f1b7a9cb87682486e99d15fb0ebdd5bfb4241
+  checksum: 10/3e53379e7836c7583da9a4a26bb3620d4a66a995207ff98aaa671362744a2f0aef44a4b3c0bf92ea90e43725b0f7e9cca889182439185fbfb7623851656bd6e6
   languageName: node
   linkType: hard
 
@@ -7423,9 +7423,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"renovate@npm:45.38.0":
-  version: 45.38.0
-  resolution: "renovate@npm:45.38.0"
+"renovate@npm:45.40.2":
+  version: 45.40.2
+  resolution: "renovate@npm:45.40.2"
   dependencies:
     "@aws-sdk/client-codecommit": "npm:3.1176.0"
     "@aws-sdk/client-ec2": "npm:3.1176.0"
@@ -7458,7 +7458,7 @@ __metadata:
     "@pnpm/parse-overrides": "npm:1001.0.4"
     "@qnighy/marshal": "npm:0.1.3"
     "@redis/client": "npm:6.4.0"
-    "@renovatebot/base-image": "npm:14.13.4"
+    "@renovatebot/base-image": "npm:14.15.1"
     "@renovatebot/detect-tools": "npm:5.0.0"
     "@renovatebot/good-enough-parser": "npm:4.0.3"
     "@renovatebot/osv-offline": "npm:4.5.13"
@@ -7481,7 +7481,7 @@ __metadata:
     commander: "npm:15.1.0"
     common-tags: "npm:1.8.2"
     croner: "npm:11.1.0"
-    cronstrue: "npm:3.66.0"
+    cronstrue: "npm:3.67.0"
     deepmerge: "npm:4.3.1"
     dequal: "npm:2.0.3"
     detect-indent: "npm:7.0.2"
@@ -7497,7 +7497,7 @@ __metadata:
     fs-extra: "npm:11.4.1"
     git-url-parse: "npm:16.1.1"
     github-url-from-git: "npm:1.5.0"
-    glob: "npm:14.0.8"
+    glob: "npm:14.0.9"
     global-agent: "npm:3.0.0"
     google-auth-library: "npm:11.4.0"
     got: "npm:16.2.0"
@@ -7514,11 +7514,11 @@ __metadata:
     luxon: "npm:3.7.2"
     markdown-it: "npm:15.0.3"
     markdown-table: "npm:3.1.0"
-    minimatch: "npm:11.0.11"
+    minimatch: "npm:11.0.12"
     moo: "npm:0.5.3"
     ms: "npm:2.1.3"
     neotraverse: "npm:1.0.2"
-    node-html-parser: "npm:9.0.16"
+    node-html-parser: "npm:9.0.17"
     openpgp: "npm:6.3.3"
     p-all: "npm:5.0.1"
     p-map: "npm:7.1.2"
@@ -7538,11 +7538,11 @@ __metadata:
     semver-stable: "npm:3.0.0"
     semver-utils: "npm:1.1.4"
     shlex: "npm:3.0.1"
-    simple-git: "npm:4.2.2"
+    simple-git: "npm:4.3.0"
     slugify: "npm:1.6.9"
     source-map-support: "npm:0.5.21"
     strip-json-comments: "npm:5.1.0"
-    tar: "npm:8.1.5"
+    tar: "npm:8.1.7"
     toml-eslint-parser: "npm:1.0.3"
     upath: "npm:3.0.8"
     url-join: "npm:6.0.0"
@@ -7559,7 +7559,7 @@ __metadata:
   bin:
     renovate: dist/renovate.js
     renovate-config-validator: dist/config-validator.js
-  checksum: 10/586a7d9b09324bc428e5cf66ff4b5d36989d6da0e4bb1e4acf91c33751089ca4dfa091b4be74e8c54ffd756bc31aff1d95d7702e71366fd6da708276f95db5e3
+  checksum: 10/1b0287ec4c470f201a7b887f18697a7923bfca64452250c9a000a7a0b7b65496ab73713d9c12d32d6532c1887d6f1f55f183413615e53282f765863474bbf3b7
   languageName: node
   linkType: hard
 
@@ -7919,16 +7919,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"simple-git@npm:4.2.2":
-  version: 4.2.2
-  resolution: "simple-git@npm:4.2.2"
+"simple-git@npm:4.3.0":
+  version: 4.3.0
+  resolution: "simple-git@npm:4.3.0"
   dependencies:
     "@kwsites/file-exists": "npm:^1.1.1"
     "@kwsites/promise-deferred": "npm:^1.1.1"
     "@simple-git/args-pathspec": "npm:1.0.4"
-    "@simple-git/argv-parser": "npm:3.1.2"
+    "@simple-git/argv-parser": "npm:3.1.3"
     debug: "npm:^4.4.0"
-  checksum: 10/42dd345693985977867e31af3f571076b5edc660ef50b2d6da785e9004095ebab4d25b1f174565ca8bf392c148cebb8a1e6306eb48ed2ff58eeddd5343902f38
+  checksum: 10/4df7789501dcf75009d3c6138bdc46050fdbbe80660f455d141435fe398918ca3bf290a2c76e39b535e46f699389bc51709ee10bc9b42b24d05774176d058618
   languageName: node
   linkType: hard
 
@@ -8132,10 +8132,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tar@npm:8.1.5":
-  version: 8.1.5
-  resolution: "tar@npm:8.1.5"
-  checksum: 10/a9a8b9ab1ae10c5abc41e0add3227ace63bdf85ea935108b37c4a461917a66d2448e25c4e76f7cb943b6777d1640c705b3d3c34142f9c83b6e4e9222dd023e1a
+"tar@npm:8.1.7":
+  version: 8.1.7
+  resolution: "tar@npm:8.1.7"
+  checksum: 10/52b9bb313ac434d18c765ca0af53210d50dbb58f893c9124e228c69bfd9590413f4aea4d0282c82b9d1745b93d86a4927cec024f036a9d3e6b2eb5194e100b01
   languageName: node
   linkType: hard
 
