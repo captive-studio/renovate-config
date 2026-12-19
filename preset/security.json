@@ -1,0 +1,17 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "description": "Délai de release par défaut, repris de w5s/renovate-config (ADR 0007) : 2 jours pour tout type d'update que preset/minimumReleaseAge ne précise pas. Les digests n'ont pas de date de publication : sans exemption, renovate/stability-days resterait pending et l'automerge n'aboutirait jamais.",
+  "vulnerabilityAlerts": {
+    "schedule": []
+  },
+  "lockFileMaintenance": {
+    "minimumReleaseAge": null
+  },
+  "minimumReleaseAge": "2 days",
+  "packageRules": [
+    {
+      "matchUpdateTypes": ["digest", "pinDigest"],
+      "minimumReleaseAge": null
+    }
+  ]
+}

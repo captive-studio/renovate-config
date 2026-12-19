@@ -3,7 +3,22 @@
   "description": "Commit gitmoji preset",
   "commitMessagePrefix": "⬆️",
   "commitMessageAction": "Upgrade",
+  "lockFileMaintenance": {
+    "commitMessagePrefix": "🔨"
+  },
   "packageRules": [
+    {
+      "matchUpdateTypes": ["digest", "bump"],
+      "commitMessagePrefix": "🔖"
+    },
+    {
+      "matchDepTypes": ["devDependencies", "pnpm.catalog.dev"],
+      "commitMessagePrefix": "🔨"
+    },
+    {
+      "matchCategories": ["ci"],
+      "commitMessagePrefix": "👷"
+    },
     {
       "matchUpdateTypes": ["pin", "pinDigest"],
       "commitMessagePrefix": "📌",

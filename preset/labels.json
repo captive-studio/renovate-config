@@ -1,0 +1,50 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "description": "Labels des PR de dépendances, repris de w5s/renovate-config (ADR 0007)",
+  "labels": ["dependencies"],
+  "packageRules": [
+    {
+      "description": "Label update type patch",
+      "matchUpdateTypes": ["patch"],
+      "addLabels": ["dependencies:patch"]
+    },
+    {
+      "description": "Label update type minor",
+      "matchUpdateTypes": ["minor"],
+      "addLabels": ["dependencies:minor"]
+    },
+    {
+      "description": "Label update type major",
+      "matchUpdateTypes": ["major"],
+      "addLabels": ["dependencies:major"]
+    },
+    {
+      "description": "Label dependency type runtime",
+      "matchDepTypes": ["dependencies", "peerDependencies"],
+      "addLabels": ["dependencies:runtime"]
+    },
+    {
+      "description": "Label dependency type dev",
+      "matchDepTypes": ["devDependencies", "pnpm.catalog.dev"],
+      "addLabels": ["dependencies:dev"]
+    },
+    {
+      "description": "CI dependencies",
+      "matchCategories": ["ci"],
+      "addLabels": ["dependencies:ci", "ci:full"]
+    },
+    {
+      "description": "CI dependencies",
+      "matchManagers": ["github-actions"],
+      "addLabels": ["dependencies:ci", "ci:full"]
+    },
+    {
+      "description": "Docker dependencies",
+      "matchManagers": ["dockerfile", "docker-compose"],
+      "addLabels": ["dependencies:infra", "ci:full"]
+    }
+  ],
+  "vulnerabilityAlerts": {
+    "addLabels": ["dependencies:security"]
+  }
+}
