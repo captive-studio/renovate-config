@@ -1,0 +1,15 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "description": "Réglages par défaut repris de w5s/renovate-config:_base (ADR 0007). Placé avant :pinAllExceptPeerDependencies, dont le rangeStrategy pin doit l'emporter.",
+  "automerge": false,
+  "forkProcessing": "disabled",
+  "ignoreUnstable": true,
+  "lockFileMaintenance": {
+    "enabled": true
+  },
+  "prCreation": "immediate",
+  "rangeStrategy": "auto",
+  "rebaseWhen": "auto",
+  "separateMajorMinor": true,
+  "separateMinorPatch": true
+}

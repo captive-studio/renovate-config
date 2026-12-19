@@ -32,6 +32,12 @@ En pratique :
 
 Ordre suggéré, du plus risqué au moins risqué : `w5s:_base` (porte le délai de release et la création des PR), puis `automergeRecommended` (décide de ce qui merge sans revue), puis `groupRecommended`.
 
+## Suivi
+
+2026-12-19 : `w5s:_base` est repris. Le 17/12, w5s y a ajouté `preset/postUpgrade`, une tâche post-upgrade sur tous les paquets que l'application Renovate de Mend refuse (`has not been added to the allowed list in allowedCommands`) : toutes les PR Renovate de captive-platform sont passées en échec sur `renovate/artifacts`. Les presets natifs qu'il étendait sont étendus par `base.json`, à la même place ; ses sous-presets deviennent `preset/labels`, `preset/security`, `preset/ignore` et `preset/defaults`, et ses préfixes de commit rejoignent `preset/commit`. Ne sont pas repris : `preset/postUpgrade` et l'ancien `preset/skillsNpmLock` (paquets w5s), `preset/schedule` et les réglages que `base.json` écrase déjà (assignees, dashboard, limites de PR, `platformAutomerge`, `updateNotScheduled`, alertes OSV).
+
+Restent : `automergeRecommended`, puis `groupRecommended`.
+
 ## Conséquences
 
 ### Points positifs
