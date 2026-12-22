@@ -510,7 +510,7 @@ __metadata:
     markdown-magic-subpackage-list: "npm:2.1.0"
     npm-run-all2: "npm:9.1.0"
     prettier: "npm:3.10.3"
-    renovate: "npm:45.43.6"
+    renovate: "npm:45.43.9"
     vite: "npm:8.4.4"
     vitest: "npm:5.1.2"
   languageName: unknown
@@ -525,9 +525,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@containerbase/base@npm:15.1.47":
-  version: 15.1.47
-  resolution: "@containerbase/base@npm:15.1.47"
+"@containerbase/base@npm:15.1.48":
+  version: 15.1.48
+  resolution: "@containerbase/base@npm:15.1.48"
   dependencies:
     semver: "npm:^7.8.5"
   peerDependencies:
@@ -535,7 +535,7 @@ __metadata:
   peerDependenciesMeta:
     zod:
       optional: true
-  checksum: 10/13105e7c9bc214f58ffb606f9482c188ea061433f660c664b4c93bc9af50a9c142d68f83e2197c1d7e7befd2a6b997112c9c6c6202582860ad1d8ea80380c308
+  checksum: 10/4d9b4ce8b83568776ed07ac4aaae379d18db6285c1f0b6b9a59252e3c15dfcba46b9d878388f7e776ace8f77e479b12cbddfd0c524129024baa16d016240cd74
   languageName: node
   linkType: hard
 
@@ -2072,17 +2072,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@renovatebot/base-image@npm:14.16.7":
-  version: 14.16.7
-  resolution: "@renovatebot/base-image@npm:14.16.7"
+"@renovatebot/base-image@npm:14.16.9":
+  version: 14.16.9
+  resolution: "@renovatebot/base-image@npm:14.16.9"
   dependencies:
-    "@containerbase/base": "npm:15.1.47"
+    "@containerbase/base": "npm:15.1.48"
   peerDependencies:
     zod: ^4.0.0
   peerDependenciesMeta:
     zod:
       optional: true
-  checksum: 10/1974d84a8ccb0797105bdba5fbf973ef9bdd8d72d876ea6645957a9710c64ec84a4817108bbe7068f20e02171a2afc1ebf34dd7e2291f50c96ff65097aa0fca9
+  checksum: 10/d2cfc9d125a5918d9c4089f4c2e0ab383c101b7fe7d658c05af11c3529ecc35bf30aea5436738e71683d7070b9124bf3ee31b5b41183367d39502d303ef9c01b
   languageName: node
   linkType: hard
 
@@ -4871,9 +4871,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"got@npm:16.2.0":
-  version: 16.2.0
-  resolution: "got@npm:16.2.0"
+"got@npm:16.3.1":
+  version: 16.3.1
+  resolution: "got@npm:16.3.1"
   dependencies:
     "@sindresorhus/is": "npm:^8.1.0"
     byte-counter: "npm:^0.1.0"
@@ -4885,7 +4885,7 @@ __metadata:
     responselike: "npm:^4.0.2"
     type-fest: "npm:^5.10.0"
     uint8array-extras: "npm:^1.6.0"
-  checksum: 10/1420165c3bb5b3c57a69dcbdeebf3204e85c577eeb887f06b96312722c7a3a0dbd8c9ddcb55a589feb8742fe5474fd8b71bc10a8d2d1d2ac118a3bf9ace6f9ee
+  checksum: 10/bf772f9c633aef7c1641c778b579ef31bebb54ff2349f93939b212816076a020f1b5dc123a2321f0a496ce53c33f97d00769d8e7c977e310c1251bc314730353
   languageName: node
   linkType: hard
 
@@ -7432,9 +7432,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"renovate@npm:45.43.6":
-  version: 45.43.6
-  resolution: "renovate@npm:45.43.6"
+"renovate@npm:45.43.9":
+  version: 45.43.9
+  resolution: "renovate@npm:45.43.9"
   dependencies:
     "@aws-sdk/client-codecommit": "npm:3.1176.0"
     "@aws-sdk/client-ec2": "npm:3.1176.0"
@@ -7467,7 +7467,7 @@ __metadata:
     "@pnpm/parse-overrides": "npm:1001.0.4"
     "@qnighy/marshal": "npm:0.1.3"
     "@redis/client": "npm:6.4.0"
-    "@renovatebot/base-image": "npm:14.16.7"
+    "@renovatebot/base-image": "npm:14.16.9"
     "@renovatebot/detect-tools": "npm:5.0.0"
     "@renovatebot/good-enough-parser": "npm:4.0.3"
     "@renovatebot/osv-offline": "npm:4.5.13"
@@ -7509,7 +7509,7 @@ __metadata:
     glob: "npm:14.0.9"
     global-agent: "npm:3.0.0"
     google-auth-library: "npm:11.4.0"
-    got: "npm:16.2.0"
+    got: "npm:16.3.1"
     graph-data-structure: "npm:4.5.0"
     handlebars: "npm:4.7.10"
     ignore: "npm:7.0.17"
@@ -7568,7 +7568,7 @@ __metadata:
   bin:
     renovate: dist/renovate.js
     renovate-config-validator: dist/config-validator.js
-  checksum: 10/f3181625fb84642ae48e521c7e6c3d79bb5753d0d2b2c96ac1b593c1e1d30144441380253460c0af83f2657a67008556eddd02233a15148374e2ce7fa8b4dc94
+  checksum: 10/1ea35491d10f1556de9bd6de20fa3b593a3bfa49d07a5ca788c03041c2444685ead4773be23dcb5761518139d3f4b1190420da94dc4491b170696ccd96154524
   languageName: node
   linkType: hard
 
