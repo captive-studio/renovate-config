@@ -510,7 +510,7 @@ __metadata:
     markdown-magic-subpackage-list: "npm:2.1.0"
     npm-run-all2: "npm:9.1.0"
     prettier: "npm:3.10.3"
-    renovate: "npm:45.51.0"
+    renovate: "npm:45.51.4"
     vite: "npm:8.4.6"
     vitest: "npm:5.1.2"
   languageName: unknown
@@ -1391,7 +1391,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@isaacs/nonrecursive-glob-match@npm:^1.1.0, @isaacs/nonrecursive-glob-match@npm:^1.1.13":
+"@isaacs/nonrecursive-glob-match@npm:^1.1.13, @isaacs/nonrecursive-glob-match@npm:^1.1.8":
   version: 1.1.13
   resolution: "@isaacs/nonrecursive-glob-match@npm:1.1.13"
   checksum: 10/3337f619fa48f64c44337eee1e37af7089a95d5eedf935152ea2d1c6784b429331675702c87af97c79599f4491ad272daab5d8c5b6ca279fa12f2e15c586caa5
@@ -2028,9 +2028,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@renovatebot/base-image@npm:14.20.0":
-  version: 14.20.0
-  resolution: "@renovatebot/base-image@npm:14.20.0"
+"@renovatebot/base-image@npm:14.20.1":
+  version: 14.20.1
+  resolution: "@renovatebot/base-image@npm:14.20.1"
   dependencies:
     "@containerbase/base": "npm:15.1.58"
   peerDependencies:
@@ -2038,7 +2038,7 @@ __metadata:
   peerDependenciesMeta:
     zod:
       optional: true
-  checksum: 10/b5f5bc87be55565dc9a4fe78ea1d111e7b0a48c782f128a03dca1a54d4e7b9307030a388f856252b7fc0d24e28e27ce3805342a6423c629c5759cdf53db41df7
+  checksum: 10/cf2b9ecd54ba3efe21ecd2942ecf5627c8d3e02ffc17cc610663ea8dd78d75578f9186c9e11587fde8f5622a9b36a08f54142d810f42e7d2f0ebc576f967b608
   languageName: node
   linkType: hard
 
@@ -3369,10 +3369,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"croner@npm:11.1.0":
-  version: 11.1.0
-  resolution: "croner@npm:11.1.0"
-  checksum: 10/9c292934f39746a6305bcbcd9335219749d3c9981e03f63102e3de439227ab147c0ff11d0730e8b52675155a0f04cfc916a40fa5f931571cbe1cfcfb5aad6937
+"croner@npm:11.2.0":
+  version: 11.2.0
+  resolution: "croner@npm:11.2.0"
+  checksum: 10/ddf8f7f1e52043e96df4159da1149bfb6b273f05945dfeacafa442e98efc2bb07f215215dd44b88b882641ea0dc0e20b5fb2527f90c61c33e661d24de6fa2c22
   languageName: node
   linkType: hard
 
@@ -6335,13 +6335,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"minimatch@npm:11.0.13":
-  version: 11.0.13
-  resolution: "minimatch@npm:11.0.13"
+"minimatch@npm:11.0.18":
+  version: 11.0.18
+  resolution: "minimatch@npm:11.0.18"
   dependencies:
-    "@isaacs/nonrecursive-glob-match": "npm:^1.1.0"
+    "@isaacs/nonrecursive-glob-match": "npm:^1.1.8"
     brace-expansion: "npm:^5.0.12"
-  checksum: 10/346d13e4cfe73ea23a0f4a83923ed43e1c9e7cf2e64fa5c1d39fc95626a8cbf95735bc95fab6d40c19f047701224b7070317518ef972edd0e617ad2439618bd4
+  checksum: 10/230ca88c97ea80d26d3f5567211664a327309ad898dfd7f1cf7268fbdd292ebd2c14e0373c78766fafcea2b1e1ddce9ec685c8d25a5204a383a0356183373044
   languageName: node
   linkType: hard
 
@@ -7247,9 +7247,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"renovate@npm:45.51.0":
-  version: 45.51.0
-  resolution: "renovate@npm:45.51.0"
+"renovate@npm:45.51.4":
+  version: 45.51.4
+  resolution: "renovate@npm:45.51.4"
   dependencies:
     "@aws-sdk/client-codecommit": "npm:3.1176.0"
     "@aws-sdk/client-ec2": "npm:3.1176.0"
@@ -7282,7 +7282,7 @@ __metadata:
     "@pnpm/parse-overrides": "npm:1001.0.4"
     "@qnighy/marshal": "npm:0.1.3"
     "@redis/client": "npm:6.4.0"
-    "@renovatebot/base-image": "npm:14.20.0"
+    "@renovatebot/base-image": "npm:14.20.1"
     "@renovatebot/detect-tools": "npm:5.0.0"
     "@renovatebot/good-enough-parser": "npm:4.0.4"
     "@renovatebot/osv-offline": "npm:4.5.13"
@@ -7304,7 +7304,7 @@ __metadata:
     clean-git-ref: "npm:2.0.1"
     commander: "npm:15.1.0"
     common-tags: "npm:1.8.2"
-    croner: "npm:11.1.0"
+    croner: "npm:11.2.0"
     cronstrue: "npm:3.70.0"
     deepmerge: "npm:4.3.1"
     dequal: "npm:2.0.3"
@@ -7338,7 +7338,7 @@ __metadata:
     luxon: "npm:3.7.2"
     markdown-it: "npm:15.1.0"
     markdown-table: "npm:3.1.0"
-    minimatch: "npm:11.0.13"
+    minimatch: "npm:11.0.18"
     moo: "npm:0.5.3"
     ms: "npm:2.1.3"
     neotraverse: "npm:1.0.2"
@@ -7383,7 +7383,7 @@ __metadata:
   bin:
     renovate: dist/renovate.js
     renovate-config-validator: dist/config-validator.js
-  checksum: 10/055f38f4ed67b9323996330c624f7e200b80c74c5255edb43d0a017b0934e39b5101ace041ecdb9fae18f488a376c943a1a7309e150cb1671d18f7875438bec5
+  checksum: 10/b023bec1331b33c6a1b736124f698163a9ceee1b86a01563af25b5c840a9640975843647d6f8bd10b0fd1fd6a3f1d97c0e496842517ea685a0baa5d5ea8dd843
   languageName: node
   linkType: hard
 
