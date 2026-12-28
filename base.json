@@ -38,6 +38,10 @@
   "postUpdateOptions": ["npmDedupe"],
   "prConcurrentLimit": 5,
   "prHourlyLimit": 0,
+  "lockFileMaintenance": {
+    "description": "Sans limite de PR simultanées : cette PR porte les correctifs des dépendances transitives, que des PR en attente ne doivent pas bloquer.",
+    "prConcurrentLimit": 0
+  },
   "platformAutomerge": true,
   "updateNotScheduled": true,
   "assigneesFromCodeOwners": false,
