@@ -111,19 +111,37 @@ describe('Expo preset', () => {
         matchPackageNames: expect.arrayContaining(['jest-expo']),
         matchUpdateTypes: ['minor', 'patch'],
         groupName: 'Expo SDK',
-        enabled: true,
       }),
     );
   });
 
-  test.each(['jest-expo', 'babel-preset-expo'])('does not update %s, locked by the Expo SDK', (packageName) => {
+  test('opens Expo SDK minor/patch PRs even when red PRs fill the concurrent limit', () => {
+    expect(expoJSON.packageRules).toContainEqual(
+      expect.objectContaining({
+        matchPackageNames: expect.arrayContaining(['jest-expo']),
+        matchUpdateTypes: ['minor', 'patch'],
+        prConcurrentLimit: 0,
+      }),
+    );
+  });
+
+  test('does not update babel-preset-expo, locked by the Expo SDK', () => {
     expect(expoJSON.packageRules).toContainEqual(
       expect.objectContaining({
         description: 'Ne pas mettre à jour les deps verrouillées par Expo',
-        matchPackageNames: expect.arrayContaining([packageName]),
+        matchPackageNames: expect.arrayContaining(['babel-preset-expo']),
         enabled: false,
       }),
     );
+  });
+
+  // Une règle `enabled: false` sans matchUpdateTypes écarte le paquet avant la recherche de versions :
+  // aucune règle par type de montée ne peut ensuite le réactiver.
+  test('disables jest-expo for major updates only', () => {
+    const disabling = expoJSON.packageRules.filter(
+      (rule) => rule.enabled === false && rule.matchPackageNames?.includes('jest-expo'),
+    );
+    expect(disabling.map((rule) => rule.matchUpdateTypes)).toEqual([['major']]);
   });
 });
 

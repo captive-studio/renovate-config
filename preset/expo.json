@@ -10,7 +10,6 @@
         "@react-navigation/native",
         "@shopify/flash-list",
         "babel-preset-expo",
-        "jest-expo",
         "react-native",
         "react-native-safe-area-context",
         "react-native-reanimated",
@@ -42,11 +41,17 @@
       "rangeStrategy": "bump"
     },
     {
-      "description": "Regrouper les montées minor/patch du SDK Expo dans une seule PR : `expo install --check` exige que expo, expo-*, @expo/* et jest-expo soient alignés ensemble, une PR par paquet reste rouge. Réactive jest-expo (bloqué plus haut) pour ses seules montées minor/patch.",
+      "description": "jest-expo suit le SDK Expo : jamais de majeure par Renovate. Ne pas le désactiver sans matchUpdateTypes : Renovate l'écarterait avant de chercher ses versions, et le groupe Expo SDK ne le verrait plus.",
+      "matchPackageNames": ["jest-expo"],
+      "matchUpdateTypes": ["major"],
+      "enabled": false
+    },
+    {
+      "description": "Regrouper les montées minor/patch du SDK Expo dans une seule PR : `expo install --check` exige que expo, expo-*, @expo/* et jest-expo soient alignés ensemble, une PR par paquet reste rouge. Sans limite de PR simultanées : tant que cette PR n'est pas mergée, expo-doctor met toutes les autres au rouge, et ces PR rouges occupent la limite.",
       "matchPackageNames": ["/^(@expo|expo)($|[-/])/", "jest-expo"],
       "matchUpdateTypes": ["minor", "patch"],
       "groupName": "Expo SDK",
-      "enabled": true
+      "prConcurrentLimit": 0
     }
   ]
 }
