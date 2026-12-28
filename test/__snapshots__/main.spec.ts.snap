@@ -60,6 +60,10 @@ exports[`Configuration snapshot > base.json 1`] = `
   ],
   "internalChecksAsSuccess": true,
   "internalChecksFilter": "strict",
+  "lockFileMaintenance": {
+    "description": "Sans limite de PR simultanées : cette PR porte les correctifs des dépendances transitives, que des PR en attente ne doivent pas bloquer.",
+    "prConcurrentLimit": 0,
+  },
   "onboarding": false,
   "osvVulnerabilityAlerts": true,
   "platformAutomerge": true,
