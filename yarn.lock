@@ -5575,11 +5575,11 @@ __metadata:
   linkType: hard
 
 "linkify-it@npm:^6.1.2":
-  version: 6.1.2
-  resolution: "linkify-it@npm:6.1.2"
+  version: 6.1.3
+  resolution: "linkify-it@npm:6.1.3"
   dependencies:
     uc.micro: "npm:^3.0.0"
-  checksum: 10/697b4f260063d73ecc5ee1c6644c4c9c29fee7e2e29446febfbe810192fef0b8997034168d0b1ea561deaa3e5742752b3cfdb415d146610a8730c7c6cd7f039f
+  checksum: 10/2508dc23b4c5396f4b5469d37de550ff6f1439115dd4e529179f3aa96a685a6c7336345af46ec8e15931156f8171c2c9dd9f4e912da80e874929e725b64d3f57
   languageName: node
   linkType: hard
 
@@ -7650,9 +7650,9 @@ __metadata:
   linkType: hard
 
 "shell-quote@npm:^1.12.0":
-  version: 1.12.0
-  resolution: "shell-quote@npm:1.12.0"
-  checksum: 10/18b3e382272804e79fd3187c18877cfd4e736b5afb576bf1ab66a561b0a0e26eada4b7c8eb45473d1f17268ffcf12d0aaa90b9235132123eb673df5d0a5df943
+  version: 1.12.1
+  resolution: "shell-quote@npm:1.12.1"
+  checksum: 10/dfa2f107916917277098eea3b8d3926c477ebe030a2982e0315b9e035004d971fb9022e0e5c267aa489a194e54482d31203c1a359a32eaf1eab52a66b0dfe9d6
   languageName: node
   linkType: hard
 
