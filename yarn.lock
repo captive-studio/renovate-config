@@ -540,8 +540,8 @@ __metadata:
   linkType: hard
 
 "@containerbase/base@npm:^15.0.0":
-  version: 15.1.60
-  resolution: "@containerbase/base@npm:15.1.60"
+  version: 15.1.66
+  resolution: "@containerbase/base@npm:15.1.66"
   dependencies:
     semver: "npm:^7.8.5"
   peerDependencies:
@@ -549,7 +549,7 @@ __metadata:
   peerDependenciesMeta:
     zod:
       optional: true
-  checksum: 10/1dff419967ab7b1e2b9ae99da1795573791ca6a0556d336c5e106cdb3c08bf5bfc6b16aaf692347b411513d8fb4bc257c01aa64dae69229a8abce1bf4e1b6297
+  checksum: 10/f16f03b21cc2068af19a090ed367af4e85ccca81ab0e5ba28874c051ebbedd1df4f6b63e3233dc14b78e41914e155764c50017597b27fdd3f27b796fa57c9b8a
   languageName: node
   linkType: hard
 
@@ -4253,9 +4253,9 @@ __metadata:
   linkType: hard
 
 "fast-deep-equal@npm:^3.1.1, fast-deep-equal@npm:^3.1.3":
-  version: 3.1.3
-  resolution: "fast-deep-equal@npm:3.1.3"
-  checksum: 10/e21a9d8d84f53493b6aa15efc9cfd53dd5b714a1f23f67fb5dc8f574af80df889b3bce25dc081887c6d25457cce704e636395333abad896ccdec03abaf1f3f9d
+  version: 3.1.5
+  resolution: "fast-deep-equal@npm:3.1.5"
+  checksum: 10/ed46fb738cf2e25c2411d40f7ae93bee3c0062a76dd0b815d36ef3e833d26fe7b6f2339bd6b06ff8081a3a8dc232a41539c06455b6296e300f53cbc595b2853d
   languageName: node
   linkType: hard
 
@@ -5926,8 +5926,8 @@ __metadata:
   linkType: hard
 
 "memoizee@npm:^0.4.14":
-  version: 0.4.18
-  resolution: "memoizee@npm:0.4.18"
+  version: 0.4.19
+  resolution: "memoizee@npm:0.4.19"
   dependencies:
     d: "npm:^1.0.2"
     es5-ext: "npm:^0.10.64"
@@ -5937,7 +5937,7 @@ __metadata:
     lru-queue: "npm:^0.1.0"
     next-tick: "npm:^1.1.0"
     timers-ext: "npm:^0.1.8"
-  checksum: 10/971b55b4450a0f68e33d483ee34d188dd48d5e899fb5a7bcedd77cab424710672aa6fbb429b0965c2482e42e410b018df9936f8b3596b4dd8528132692544979
+  checksum: 10/983e87927f462eb3ecaf45517235e72af96c7a61947b475108495af96f51d5b7d52cca81f0cb797dc00cf564d74482b165350b009e142bf301892bdd093a1740
   languageName: node
   linkType: hard
 
@@ -6364,12 +6364,12 @@ __metadata:
   linkType: hard
 
 "minimatch@npm:^11.0.5, minimatch@npm:^11.0.8, minimatch@npm:~11.0.10":
-  version: 11.0.27
-  resolution: "minimatch@npm:11.0.27"
+  version: 11.0.28
+  resolution: "minimatch@npm:11.0.28"
   dependencies:
     "@isaacs/nonrecursive-glob-match": "npm:^1.1.13"
     brace-expansion: "npm:^5.1.6"
-  checksum: 10/b3f925a9f84db0279141cc3b362e9fbebaad80286311a1c33102dc9612159b6231991404d55ced7de90931a1b584cfe3c7ea7fb1a0118228665a6e7ed2e976f3
+  checksum: 10/7d2b5e9f5ff43020265adb6cfb3b5411cf908b689993db29686b842210074289026eb708ab851071b742514f7d64d6317e142c4a69320ccd6aa1b8eb6a021474
   languageName: node
   linkType: hard
 
@@ -7939,9 +7939,9 @@ __metadata:
   linkType: hard
 
 "tar@npm:^8.0.2":
-  version: 8.2.1
-  resolution: "tar@npm:8.2.1"
-  checksum: 10/578e269d573883ce1d697734d5c29a7bfb76ccc3de1cfe3beea3116d72924236f557bfe6efa3c3d6b2ff3b88ab32d29ad173b14b56f29534ed1a56dd6bbf5b6a
+  version: 8.2.3
+  resolution: "tar@npm:8.2.3"
+  checksum: 10/fdb7f2f8ead180d83518e0f7d9c88750d3e393d192deab9dc942bc88adba802973ae5c39985c4292440eb1dad15ed25eea85dabe49541a6a653b1b65ad15a522
   languageName: node
   linkType: hard
 
