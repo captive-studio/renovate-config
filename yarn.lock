@@ -511,7 +511,7 @@ __metadata:
     markdown-magic-subpackage-list: "npm:2.1.0"
     npm-run-all2: "npm:9.1.0"
     prettier: "npm:3.10.3"
-    renovate: "npm:45.59.1"
+    renovate: "npm:45.60.3"
     vite: "npm:8.4.6"
     vitest: "npm:5.1.2"
   languageName: unknown
@@ -526,9 +526,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@containerbase/base@npm:15.1.68":
-  version: 15.1.68
-  resolution: "@containerbase/base@npm:15.1.68"
+"@containerbase/base@npm:15.1.70":
+  version: 15.1.70
+  resolution: "@containerbase/base@npm:15.1.70"
   dependencies:
     semver: "npm:^7.8.5"
   peerDependencies:
@@ -536,7 +536,7 @@ __metadata:
   peerDependenciesMeta:
     zod:
       optional: true
-  checksum: 10/e49aff02cf06497b9b9c94c542f2d2503b369ebc734a0c6fe4a949adea08e0f100ff45ecc3c97430d3d09d747e1db9bfe839740a32b450f761b06c671a0ee5de
+  checksum: 10/03b76e70aa6d8466859fd2cce2d182686bc13e62d172db284b638ff178caa6786b65360cc77e134fe8f7d880017af9628b93be90c91149240651a7cab60d2003
   languageName: node
   linkType: hard
 
@@ -2029,17 +2029,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@renovatebot/base-image@npm:14.26.4":
-  version: 14.26.4
-  resolution: "@renovatebot/base-image@npm:14.26.4"
+"@renovatebot/base-image@npm:14.27.4":
+  version: 14.27.4
+  resolution: "@renovatebot/base-image@npm:14.27.4"
   dependencies:
-    "@containerbase/base": "npm:15.1.68"
+    "@containerbase/base": "npm:15.1.70"
   peerDependencies:
     zod: ^4.0.0
   peerDependenciesMeta:
     zod:
       optional: true
-  checksum: 10/a8b10ec8a23ea3f90adc22244a3e706f59e77f01d26d60f41cf95fcc91e321e0567b810db3bf23fafd47e4ab87d118cc98dcad4d4db897744c69fd2595636234
+  checksum: 10/45b38989d55417c8b7ff96599a0ae08041906e7f986eadd543670c01684916910899eab8973edb59561eaf46333d54668ef651f64292e6439f9faa08fb799752
   languageName: node
   linkType: hard
 
@@ -2055,15 +2055,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@renovatebot/good-enough-parser@npm:4.0.4":
-  version: 4.0.4
-  resolution: "@renovatebot/good-enough-parser@npm:4.0.4"
+"@renovatebot/good-enough-parser@npm:4.0.5":
+  version: 4.0.5
+  resolution: "@renovatebot/good-enough-parser@npm:4.0.5"
   dependencies:
-    "@thi.ng/zipper": "npm:2.1.183"
+    "@thi.ng/zipper": "npm:2.1.184"
     "@types/moo": "npm:0.5.10"
     klona: "npm:2.0.6"
     moo: "npm:0.5.3"
-  checksum: 10/12452f779ff463d1a88be780417bbccf9787a0834bffed3abb1cc9d8b12eaa89253ee61af3fa6bd0791964be6e812c71e09ac864553fba08d2413634cfbb5117
+  checksum: 10/b5f410e8baacf4b831cf0f5c60c8b846f509709c2fe77ef8069c1af9a2ca0b179178ed81fd98747fcc3e48aaf0f721a383f3584f5863db569024511b55cfbe84
   languageName: node
   linkType: hard
 
@@ -2370,7 +2370,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@thi.ng/arrays@npm:^2.14.28":
+"@thi.ng/arrays@npm:^2.14.29":
   version: 2.14.29
   resolution: "@thi.ng/arrays@npm:2.14.29"
   dependencies:
@@ -2384,7 +2384,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@thi.ng/checks@npm:^3.11.3, @thi.ng/checks@npm:^3.11.4":
+"@thi.ng/checks@npm:^3.11.4":
   version: 3.11.4
   resolution: "@thi.ng/checks@npm:3.11.4"
   checksum: 10/679cf7294fa495882964159e67a564e46dabdfb5e98c9c0d32ff057d8d85c29acf52ccc30de9cabc16816adc246967e57bd14e9920c989d0164049b9d8c8d591
@@ -2407,7 +2407,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@thi.ng/errors@npm:^2.6.19, @thi.ng/errors@npm:^2.6.20":
+"@thi.ng/errors@npm:^2.6.20":
   version: 2.6.20
   resolution: "@thi.ng/errors@npm:2.6.20"
   checksum: 10/0d12fced39ff1539ef966b98c3eaa55b33d0d03b62bd586f33fcf2d05c6b46427efdbebde52c3e2302ffa7bda6b180b17c1cee2298931ef110826eab236adf1f
@@ -2424,15 +2424,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@thi.ng/zipper@npm:2.1.183":
-  version: 2.1.183
-  resolution: "@thi.ng/zipper@npm:2.1.183"
+"@thi.ng/zipper@npm:2.1.184":
+  version: 2.1.184
+  resolution: "@thi.ng/zipper@npm:2.1.184"
   dependencies:
     "@thi.ng/api": "npm:^8.12.29"
-    "@thi.ng/arrays": "npm:^2.14.28"
-    "@thi.ng/checks": "npm:^3.11.3"
-    "@thi.ng/errors": "npm:^2.6.19"
-  checksum: 10/e19a06f6f00ff9103690e94af05e5f6ab9bdff26671b16f5e918246b42a1c2aead8ab41226e2e1a73a9fdc5d22d3e39809100193e9d739a25267321a3e501a0e
+    "@thi.ng/arrays": "npm:^2.14.29"
+    "@thi.ng/checks": "npm:^3.11.4"
+    "@thi.ng/errors": "npm:^2.6.20"
+  checksum: 10/5b337ffc98cdd66d4785fcf69209c2a8ffd6bb94fa5cc7d7eef487b976cd58d2ed169fcd2541e17d60a35f5f25d0434c29940b72f9a6cad1c9f65a6463d8c0d8
   languageName: node
   linkType: hard
 
@@ -5683,9 +5683,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"markdown-it@npm:15.2.0":
-  version: 15.2.0
-  resolution: "markdown-it@npm:15.2.0"
+"markdown-it@npm:15.2.1":
+  version: 15.2.1
+  resolution: "markdown-it@npm:15.2.1"
   dependencies:
     argparse: "npm:^3.0.4"
     entities: "npm:^8.1.0"
@@ -5695,7 +5695,7 @@ __metadata:
     uc.micro: "npm:^3.0.0"
   bin:
     markdown-it: bin/markdown-it.mjs
-  checksum: 10/153270591bdfc57424c8118bc48b661b654a105dfe7ba2cfb789fa142f0bd40f3720a7e6fc7497bd1b5f1d86c1dbc58aa647d4d53693ddac29927fc33cf76801
+  checksum: 10/e201452fffe38c67a3543cf682b72a7e775519c54d7c99eaa12144a78df531d914df820513507527d488c93d5de64758b631b3b0830338784ed2b7b8d231e94f
   languageName: node
   linkType: hard
 
@@ -6611,13 +6611,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"node-html-parser@npm:9.0.22":
-  version: 9.0.22
-  resolution: "node-html-parser@npm:9.0.22"
+"node-html-parser@npm:9.0.23":
+  version: 9.0.23
+  resolution: "node-html-parser@npm:9.0.23"
   dependencies:
     css-select: "npm:^7.0.0"
     entities: "npm:^8.0.0"
-  checksum: 10/8cb4c04ee201f893cdc414e2c301dab3448e16ecf419109db0587e3c4e0c23f0a07cc7ad0d652aeebf7d91c5f14bff5433a06ff8534d1e5c8a66199d0da28852
+  checksum: 10/35d09daa6c768c1050ddab53e2fe6e20d76b7b011c0fdc3a99afc3b2fbb11da451761ec88f26d9de19c6969eb09d852fcd9afe882d1de34ce962e626f2fa0030
   languageName: node
   linkType: hard
 
@@ -7248,9 +7248,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"renovate@npm:45.59.1":
-  version: 45.59.1
-  resolution: "renovate@npm:45.59.1"
+"renovate@npm:45.60.3":
+  version: 45.60.3
+  resolution: "renovate@npm:45.60.3"
   dependencies:
     "@aws-sdk/client-codecommit": "npm:3.1176.0"
     "@aws-sdk/client-ec2": "npm:3.1176.0"
@@ -7283,9 +7283,9 @@ __metadata:
     "@pnpm/parse-overrides": "npm:1001.0.4"
     "@qnighy/marshal": "npm:0.1.3"
     "@redis/client": "npm:6.4.0"
-    "@renovatebot/base-image": "npm:14.26.4"
+    "@renovatebot/base-image": "npm:14.27.4"
     "@renovatebot/detect-tools": "npm:5.0.0"
-    "@renovatebot/good-enough-parser": "npm:4.0.4"
+    "@renovatebot/good-enough-parser": "npm:4.0.5"
     "@renovatebot/osv-offline": "npm:4.5.13"
     "@renovatebot/pep440": "npm:6.0.1"
     "@renovatebot/pgp": "npm:2.0.7"
@@ -7337,13 +7337,13 @@ __metadata:
     jsonc-weaver: "npm:0.3.1"
     klona: "npm:2.0.6"
     luxon: "npm:3.7.2"
-    markdown-it: "npm:15.2.0"
+    markdown-it: "npm:15.2.1"
     markdown-table: "npm:3.1.0"
     minimatch: "npm:11.0.22"
     moo: "npm:0.5.3"
     ms: "npm:2.1.3"
     neotraverse: "npm:1.0.2"
-    node-html-parser: "npm:9.0.22"
+    node-html-parser: "npm:9.0.23"
     openpgp: "npm:6.3.3"
     p-all: "npm:5.0.1"
     p-map: "npm:7.1.2"
@@ -7367,7 +7367,7 @@ __metadata:
     slugify: "npm:1.6.9"
     source-map-support: "npm:0.5.21"
     strip-json-comments: "npm:5.1.0"
-    tar: "npm:8.1.12"
+    tar: "npm:8.2.2"
     toml-eslint-parser: "npm:1.0.3"
     upath: "npm:3.0.8"
     url-join: "npm:6.0.1"
@@ -7384,7 +7384,7 @@ __metadata:
   bin:
     renovate: dist/renovate.js
     renovate-config-validator: dist/config-validator.js
-  checksum: 10/ea3eacf338e73cb6ca1528b4e98b27389ce15bf2de25289c68286f66db00f28c563b8dde41e56516c3a535536fb6c33d8b03c0d1ded82da859f6639e81646176
+  checksum: 10/80fbd43496d6193f22e9af2b7f06a2a8cef8603a658ae731dac45011c6215266ec956ef9c51e3f7953de076321bc241a431d98eec4a20b23f3fa8f71aa0680b5
   languageName: node
   linkType: hard
 
@@ -7919,10 +7919,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tar@npm:8.1.12":
-  version: 8.1.12
-  resolution: "tar@npm:8.1.12"
-  checksum: 10/98b6e60addf6924ad5d52e2f6475dbf8a9439f43f0946b1470c4c8b88a7c72b51a7f0aca9af71ef284555f4c2424f62acf62488bde70a3bb5d11ba95a1558035
+"tar@npm:8.2.2":
+  version: 8.2.2
+  resolution: "tar@npm:8.2.2"
+  checksum: 10/99af984799f9d0ff3afc9f0c71c292e09bcc44843e2cd1bad455dbc1fb6dacfcd20a11c8d4eaba54c496fba2d43f9b6f0a46ff6b4e71824b205a5e97866e34eb
   languageName: node
   linkType: hard
 
