@@ -541,8 +541,8 @@ __metadata:
   linkType: hard
 
 "@containerbase/base@npm:^15.0.0":
-  version: 15.1.72
-  resolution: "@containerbase/base@npm:15.1.72"
+  version: 15.1.73
+  resolution: "@containerbase/base@npm:15.1.73"
   dependencies:
     semver: "npm:^7.8.5"
   peerDependencies:
@@ -550,7 +550,7 @@ __metadata:
   peerDependenciesMeta:
     zod:
       optional: true
-  checksum: 10/96d475734fdf9c6145f0aeabc673421c142a627a4eb6b23dbf2adc7106b137818be5d53033cd336008de45cd44c8ba47d9a6399492b60da5167e3d11098ade5d
+  checksum: 10/d51da3e0e6b750b43c20a19d179647e3e2af78d728245647eee0aaad8a5882c9d9abfddfb5d2862440b1a1ae0ec04b8ebd941118f9777e1c70cab4fbbbedc725
   languageName: node
   linkType: hard
 
@@ -1392,7 +1392,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@isaacs/nonrecursive-glob-match@npm:^1.1.10, @isaacs/nonrecursive-glob-match@npm:^1.1.14":
+"@isaacs/nonrecursive-glob-match@npm:^1.1.10, @isaacs/nonrecursive-glob-match@npm:^1.1.15":
   version: 1.1.15
   resolution: "@isaacs/nonrecursive-glob-match@npm:1.1.15"
   checksum: 10/794fdc359780c727fd2ff6a43311a2fc33d836c0a1cfa8d0c3e3ee1f7adac0faeee359d8c9b03fa924c16c624f9587def64d265a5eb20583a0aac04db4dea46b
@@ -3933,9 +3933,9 @@ __metadata:
   linkType: hard
 
 "es-module-lexer@npm:^3.0.4":
-  version: 3.0.6
-  resolution: "es-module-lexer@npm:3.0.6"
-  checksum: 10/af60e2a2b0c6efff3a3dc8c31e984d97ebaa1c6339f93cab9a9fdafea7f4bc70b68f2318095ec04e721c15c939917f4da262a24539643dd010ba4f904b1f3310
+  version: 3.0.7
+  resolution: "es-module-lexer@npm:3.0.7"
+  checksum: 10/a8a13e3153fb08b841ea81475a1abee2cd3a4a66299955aec72e5a468880c7e69c259f81be2700cd4cc44cb719b19904851f452494d24b2b2307032bfcc2b001
   languageName: node
   linkType: hard
 
@@ -5652,9 +5652,9 @@ __metadata:
   linkType: hard
 
 "lru-cache@npm:^11.0.0, lru-cache@npm:^11.1.0":
-  version: 11.6.8
-  resolution: "lru-cache@npm:11.6.8"
-  checksum: 10/2b1f007718e4b0cdf7d6db40971adff5d84d2b879258e07294edd25a6c2971bbadeec8f194a51b2ddd8928071781b70d7f8192717f4bba91741c584b6cf192a2
+  version: 11.6.9
+  resolution: "lru-cache@npm:11.6.9"
+  checksum: 10/9824e6bc5afa018dace66f4cfbfee2b6c4dfd49bce0ffecdd73e377f61f57501210a29ebdb51e85533a64be249059647583714f599ae9f0436da5a5f470fe5c1
   languageName: node
   linkType: hard
 
@@ -6365,12 +6365,12 @@ __metadata:
   linkType: hard
 
 "minimatch@npm:^11.0.5, minimatch@npm:^11.0.8, minimatch@npm:~11.0.10":
-  version: 11.0.31
-  resolution: "minimatch@npm:11.0.31"
+  version: 11.0.33
+  resolution: "minimatch@npm:11.0.33"
   dependencies:
-    "@isaacs/nonrecursive-glob-match": "npm:^1.1.14"
+    "@isaacs/nonrecursive-glob-match": "npm:^1.1.15"
     brace-expansion: "npm:^5.1.6"
-  checksum: 10/5b2d14f1efad775828726be9703d6631a3423b22f8a76b58e582798e527b8df5352d7404ba17bf9ef0223b73888b66a9fcec91f9d954852f5433a1d905c23bb4
+  checksum: 10/8adc54a6170a033d36aae23ac01b6bf759971ee1f57235635a59db2423671e1da3b2ad3015fac434cc342c6d24984e7ac0e12094f1f4cd74b314cecb71775eed
   languageName: node
   linkType: hard
 
@@ -7940,9 +7940,9 @@ __metadata:
   linkType: hard
 
 "tar@npm:^8.0.2":
-  version: 8.2.3
-  resolution: "tar@npm:8.2.3"
-  checksum: 10/fdb7f2f8ead180d83518e0f7d9c88750d3e393d192deab9dc942bc88adba802973ae5c39985c4292440eb1dad15ed25eea85dabe49541a6a653b1b65ad15a522
+  version: 8.2.4
+  resolution: "tar@npm:8.2.4"
+  checksum: 10/6a8ea83713c525ceda38d2667b4634cde94d5606a4cc4b908682d3dce8598b68a87ab63591937a02aa580b20f8acc9eaef5575092c7c04f8d31d8cc7de47f282
   languageName: node
   linkType: hard
 
